@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-11-27T05:38:21.953Z",
-  "sourceCommit": "f5c2a165b2584059ecf9511592c50cd4da5e7361",
+  "generatedAt": "2026-11-29T09:18:12.191Z",
+  "sourceCommit": "704f94d9fbaa9e8ccee95c68d8a6dd2ef1b2fe4b",
   "games": {
     "poe1": {
       "patchVersion": "3.30.0.4.3"
@@ -12,34 +12,34 @@
   },
   "batches": {
     "poe2/game": {
-      "builtAt": "2026-11-27T05:36:23.301Z",
+      "builtAt": "2026-11-29T09:16:06.281Z",
       "patch": "0.5.5.10"
     },
     "poe1/game": {
-      "builtAt": "2026-11-27T05:36:46.541Z",
+      "builtAt": "2026-11-29T09:16:33.869Z",
       "patch": "3.30.0.4.3"
     },
     "poe1/mercenary": {
-      "builtAt": "2026-11-27T05:36:48.149Z",
+      "builtAt": "2026-11-29T09:16:35.126Z",
       "patch": "3.30.0.4.3"
     },
     "poe1/trade-filters": {
-      "builtAt": "2026-11-27T05:37:51.853Z",
+      "builtAt": "2026-11-29T09:17:40.802Z",
       "staleLocales": [
         "ko"
       ]
     },
     "poe2/trade-filters": {
-      "builtAt": "2026-11-27T05:37:51.854Z",
+      "builtAt": "2026-11-29T09:17:40.803Z",
       "staleLocales": [
         "ko"
       ]
     },
     "market": {
-      "builtAt": "2026-11-27T05:38:19.680Z"
+      "builtAt": "2026-11-29T09:18:09.361Z"
     },
     "folder-icons": {
-      "builtAt": "2026-11-27T05:36:54.386Z",
+      "builtAt": "2026-11-29T09:16:40.699Z",
       "patch": "3.30.0.4.3+0.5.5.10"
     }
   },
@@ -548,14 +548,20 @@
     },
     "locales/zh-TW/trade-ui.json": {
       "batch": "market",
-      "sha256": "41fef5ba0eea1235b2c049f8f45b0befa70b052c47af9ab6742785b817148761",
-      "bytes": 56562,
+      "sha256": "b5c1a86e5fdc763b988074f1037dbf4262169f89f4003694594ef6ef7e0fff00",
+      "bytes": 56424,
+      "schema": 1
+    },
+    "poe1/base-stats.json": {
+      "batch": "poe1/game",
+      "sha256": "0b749cba25758ef3685f98a40a31891e35803674b962cf93773f4ff6ba14ae5b",
+      "bytes": 64326,
       "schema": 1
     },
     "poe1/item-art.json": {
       "batch": "poe1/game",
-      "sha256": "3789a3e617bd626d85d21559e6050fdb4995b74a785f93cea19c2884f5ac82d2",
-      "bytes": 383092
+      "sha256": "f4569c5344ddb8048a95947958046a71dc61754d8f53b0556064b74816ec7e79",
+      "bytes": 383273
     },
     "poe1/locales/de/items.json": {
       "batch": "poe1/game",
@@ -627,8 +633,8 @@
     },
     "poe1/locales/en/trade-stats.json": {
       "batch": "market",
-      "sha256": "575dd702c112906d3dd94a378fb77a511bfbc71a4c074ca80449599db0822bd8",
-      "bytes": 1550486,
+      "sha256": "49dd75822c4e9faa6573866343e3b3e19faf37616364c2fc622c9cf39b72ac22",
+      "bytes": 1550740,
       "schema": 1
     },
     "poe1/locales/es/items.json": {
@@ -834,8 +840,8 @@
     },
     "poe1/locales/zh-CN/trade-stats.json": {
       "batch": "market",
-      "sha256": "ca47c4a111b12d923417799a3d92cacaff42dbc9d1b5f9eaa28a678068dd4271",
-      "bytes": 1453819,
+      "sha256": "446aa8b5ea983de756afb255952dd234859fcb31b60c5f5670bea5b52ac3e1d9",
+      "bytes": 1454155,
       "schema": 1
     },
     "poe1/locales/zh-TW/items.json": {
@@ -910,8 +916,8 @@
     },
     "poe1/locales/zh-TW/trade-stats.json": {
       "batch": "market",
-      "sha256": "f8bef7020a4a2e54ac88d5ab8c4f0b561c50905e2848af63fb32f6b215259bb5",
-      "bytes": 1408457,
+      "sha256": "9c009a013c2459ceace6b8450df8584242ef7115dff1245ac6f04308815b6143",
+      "bytes": 1408810,
       "schema": 1
     },
     "poe1/mercenary.json": {
@@ -921,8 +927,8 @@
     },
     "poe1/mods-tiers.json": {
       "batch": "poe1/game",
-      "sha256": "21c89711ad4c1b4d838216ec62f713324c77063d24ec317f913dde973d2d86e1",
-      "bytes": 3738794,
+      "sha256": "1864fd48ab69921e99b980c5203c34b9081a09d78df5b21e7bb65c31ec513d04",
+      "bytes": 3756596,
       "schema": 2
     },
     "poe1/stat-aliases.json": {
@@ -996,7 +1002,7 @@
     },
     "poe2/locales/en/trade-stats.json": {
       "batch": "market",
-      "sha256": "6d2f1089bea4b0bd88b4694f11ac595d22da7501b1a9fc0e7fa9b8eefed21667",
+      "sha256": "f7c4855d87743bc601c72bd6a32d1a47a774dc3b5df24bafe13f55941fd5bbb3",
       "bytes": 587264,
       "schema": 1
     },
@@ -1168,7 +1174,7 @@
     },
     "poe2/locales/zh-CN/trade-stats.json": {
       "batch": "market",
-      "sha256": "2babcd06e5e956348372b08c79460ed001efab6350915bd9d9b044b8cb662d62",
+      "sha256": "cd28b7b1ccfbc61a6374d2bcd00f1a2f14c90a4cf15ddfeed23c1fb96f15259f",
       "bytes": 531589,
       "schema": 1
     },
@@ -1239,7 +1245,7 @@
     },
     "poe2/locales/zh-TW/trade-stats.json": {
       "batch": "market",
-      "sha256": "be4d609017516e3e05924ac806e319cc70563125bd5fe0900a15f17324ff3b63",
+      "sha256": "61861cc71c5a8fab74f1d601d051f84e94bfa37a52a98fb83e1a25704f03f30e",
       "bytes": 520498,
       "schema": 1
     },
