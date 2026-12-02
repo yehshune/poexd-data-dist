@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-02T15:01:13.115Z",
-  "sourceCommit": "e42fd637907db6d6b12dde59c6729241d7029598",
+  "generatedAt": "2026-12-02T15:53:07.439Z",
+  "sourceCommit": "dafb8faab35abf2eb36c52533f3dd817a6c264fc",
   "games": {
     "poe1": {
       "patchVersion": "3.30.0.6"
@@ -12,34 +12,34 @@
   },
   "batches": {
     "poe2/game": {
-      "builtAt": "2026-12-02T14:58:59.582Z",
+      "builtAt": "2026-12-02T15:50:53.856Z",
       "patch": "0.5.5.10"
     },
     "poe1/game": {
-      "builtAt": "2026-12-02T14:59:31.509Z",
+      "builtAt": "2026-12-02T15:51:28.939Z",
       "patch": "3.30.0.6"
     },
     "poe1/mercenary": {
-      "builtAt": "2026-12-02T14:59:32.369Z",
+      "builtAt": "2026-12-02T15:51:30.376Z",
       "patch": "3.30.0.6"
     },
     "poe1/trade-filters": {
-      "builtAt": "2026-12-02T15:00:38.702Z",
+      "builtAt": "2026-12-02T15:52:36.395Z",
       "staleLocales": [
         "ko"
       ]
     },
     "poe2/trade-filters": {
-      "builtAt": "2026-12-02T15:00:38.703Z",
+      "builtAt": "2026-12-02T15:52:36.396Z",
       "staleLocales": [
         "ko"
       ]
     },
     "market": {
-      "builtAt": "2026-12-02T15:01:10.384Z"
+      "builtAt": "2026-12-02T15:53:04.801Z"
     },
     "folder-icons": {
-      "builtAt": "2026-12-02T14:59:38.510Z",
+      "builtAt": "2026-12-02T15:51:35.886Z",
       "patch": "3.30.0.6+0.5.5.10"
     }
   },
@@ -868,8 +868,8 @@
     },
     "poe1/locales/zh-TW/result-labels.json": {
       "batch": "poe1/game",
-      "sha256": "3597b6bb91abbe889c378e89299c31c06f5740e32dcb0a169542c57a0752f7d9",
-      "bytes": 1015764,
+      "sha256": "5ebfa2f50868bc756de5cb822c029788d54b2c3b125e175c03b1b61eb25eb152",
+      "bytes": 1091889,
       "schema": 1
     },
     "poe1/locales/zh-TW/stat-text-items.json": {
@@ -1197,8 +1197,8 @@
     },
     "poe2/locales/zh-TW/result-labels.json": {
       "batch": "poe2/game",
-      "sha256": "3e9f4abb624a55e186ced11d3b0985b81ec4d2b798e6c7bb176487758c095c5a",
-      "bytes": 1056794,
+      "sha256": "842f8788c9e143fcbee84ea0f12dd1aba2bbb5175d3960fef68c339083313a48",
+      "bytes": 1098430,
       "schema": 1
     },
     "poe2/locales/zh-TW/stat-text-items.json": {
