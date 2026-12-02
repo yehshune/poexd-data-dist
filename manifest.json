@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-02T16:31:22.920Z",
-  "sourceCommit": "3e9d5eb79e4bd242c64be2a22dafa273d35f5d8f",
+  "generatedAt": "2026-12-02T16:50:50.297Z",
+  "sourceCommit": "3171a516328a27ac9f61001c07be0bae382a7af3",
   "games": {
     "poe1": {
       "patchVersion": "3.30.0.6"
@@ -12,37 +12,33 @@
   },
   "batches": {
     "poe2/game": {
-      "builtAt": "2026-12-02T16:28:14.316Z",
+      "builtAt": "2026-12-02T16:47:54.081Z",
       "patch": "0.5.5.10"
     },
     "poe1/game": {
-      "builtAt": "2026-12-02T16:28:46.861Z",
+      "builtAt": "2026-12-02T16:48:16.241Z",
       "patch": "3.30.0.6"
     },
     "poe1/mercenary": {
-      "builtAt": "2026-12-02T16:28:48.338Z",
+      "builtAt": "2026-12-02T16:48:17.447Z",
       "patch": "3.30.0.6"
     },
     "poe1/trade-filters": {
-      "builtAt": "2026-12-02T16:30:51.281Z",
+      "builtAt": "2026-12-02T16:50:20.147Z",
       "staleLocales": [
-        "ja",
-        "ko"
-      ]
-    },
-    "poe2/trade-filters": {
-      "builtAt": "2026-12-02T16:30:51.281Z",
-      "staleLocales": [
-        "fr",
-        "ko",
+        "de",
+        "pt",
         "th"
       ]
     },
+    "poe2/trade-filters": {
+      "builtAt": "2026-12-02T16:50:20.147Z"
+    },
     "market": {
-      "builtAt": "2026-12-02T16:31:19.497Z"
+      "builtAt": "2026-12-02T16:50:47.338Z"
     },
     "folder-icons": {
-      "builtAt": "2026-12-02T16:28:58.198Z",
+      "builtAt": "2026-12-02T16:48:21.952Z",
       "patch": "3.30.0.6+0.5.5.10"
     }
   },
@@ -722,6 +718,12 @@
       "bytes": 298485,
       "schema": 2
     },
+    "poe1/locales/ko/trade-filters.json": {
+      "batch": "poe1/trade-filters",
+      "sha256": "63ff72d42fab3b22c2a128633168c20378a64a0e2d587913806aa5c402900980",
+      "bytes": 38365,
+      "schema": 3
+    },
     "poe1/locales/pt/items.json": {
       "batch": "poe1/game",
       "sha256": "93349ba889d94f7ba4164c5e016341f2c71a3273c3037704593c6663af837a9a",
@@ -1070,6 +1072,12 @@
       "sha256": "53d6e57c841d8656b81b7dfe83e22a0e6bf6ebfbb44018164cca5c930a787671",
       "bytes": 85146,
       "schema": 2
+    },
+    "poe2/locales/ko/trade-filters.json": {
+      "batch": "poe2/trade-filters",
+      "sha256": "5e8d4b14acf03bc23232f8f7d1e13cd07ce8ca8acee82217f7377c633dfb6821",
+      "bytes": 9718,
+      "schema": 3
     },
     "poe2/locales/pt/items.json": {
       "batch": "poe2/game",
