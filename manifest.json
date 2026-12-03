@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-03T04:03:27.700Z",
-  "sourceCommit": "0b066a2a664224cd840dda5787c81c45b02aaab3",
+  "generatedAt": "2026-12-03T05:18:02.613Z",
+  "sourceCommit": "03ddda0b45157b033059afbe3caee3401deddbab",
   "games": {
     "poe1": {
       "patchVersion": "3.30.0.6"
@@ -12,32 +12,37 @@
   },
   "batches": {
     "poe2/game": {
-      "builtAt": "2026-12-03T04:00:25.611Z",
+      "builtAt": "2026-12-03T05:14:07.748Z",
       "patch": "0.5.5.10"
     },
     "poe1/game": {
-      "builtAt": "2026-12-03T04:00:56.479Z",
+      "builtAt": "2026-12-03T05:14:43.690Z",
       "patch": "3.30.0.6"
     },
     "poe1/mercenary": {
-      "builtAt": "2026-12-03T04:00:57.678Z",
+      "builtAt": "2026-12-03T05:14:46.118Z",
       "patch": "3.30.0.6"
     },
     "poe1/trade-filters": {
-      "builtAt": "2026-12-03T04:02:56.311Z",
+      "builtAt": "2026-12-03T05:17:33.306Z",
+      "staleLocales": [
+        "es",
+        "ja",
+        "pt"
+      ]
+    },
+    "poe2/trade-filters": {
+      "builtAt": "2026-12-03T05:17:33.307Z",
       "staleLocales": [
         "de",
         "ja"
       ]
     },
-    "poe2/trade-filters": {
-      "builtAt": "2026-12-03T04:02:56.312Z"
-    },
     "market": {
-      "builtAt": "2026-12-03T04:03:24.467Z"
+      "builtAt": "2026-12-03T05:17:59.578Z"
     },
     "folder-icons": {
-      "builtAt": "2026-12-03T04:01:06.135Z",
+      "builtAt": "2026-12-03T05:14:54.625Z",
       "patch": "3.30.0.6+0.5.5.10"
     }
   },
@@ -931,8 +936,8 @@
     },
     "poe1/mods-tiers.json": {
       "batch": "poe1/game",
-      "sha256": "fd68bc302e25f6eb2c6a7a882c2d3401c957eb12f7a79cd87732c9b9c625c1b0",
-      "bytes": 3756594,
+      "sha256": "ad6ad4c324d93dc7e440f9ccf7b2b0f33f28c5ceb430e8970bbfc50168f6ee81",
+      "bytes": 4200571,
       "schema": 2
     },
     "poe1/stat-aliases.json": {
@@ -1261,8 +1266,8 @@
     },
     "poe2/mods-tiers.json": {
       "batch": "poe2/game",
-      "sha256": "c00dd6fd3e4b4ea3d23d539b06f24f79cb98da4fde33e3aae7032042933eabe3",
-      "bytes": 1010961,
+      "sha256": "f05ce343cd78ac78eba0833723ba2c8b8795db4b39607a8919ab92c6e53168a6",
+      "bytes": 1108508,
       "schema": 2
     },
     "poe2/stat-aliases.json": {
