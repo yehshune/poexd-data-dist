@@ -1,0 +1,12 @@
+/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+  X-Content-Type-Options: nosniff
+
+/manifest.json
+  ! Cache-Control
+  Cache-Control: public, max-age=60, must-revalidate
+
+/blobs/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
