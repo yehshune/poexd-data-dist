@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-07T09:05:03.244Z",
+  "generatedAt": "2026-12-07T12:43:14.620Z",
   "sourceCommit": "7ebbe46c922a75bf19a7b9deec4124e7cb0a9a09",
   "games": {
     "poe1": {
@@ -27,15 +27,18 @@
       "schemaVersion": 1
     },
     "poe1/trade-filters": {
-      "builtAt": "2026-12-07T09:04:22.800Z",
+      "builtAt": "2026-12-07T12:42:43.105Z",
+      "staleLocales": [
+        "zh-CN"
+      ],
       "schemaVersion": 1
     },
     "poe2/trade-filters": {
-      "builtAt": "2026-12-07T09:04:22.801Z",
+      "builtAt": "2026-12-07T12:42:43.106Z",
       "schemaVersion": 1
     },
     "market": {
-      "builtAt": "2026-12-07T09:05:00.846Z",
+      "builtAt": "2026-12-07T12:43:12.920Z",
       "schemaVersion": 1
     },
     "folder-icons": {
