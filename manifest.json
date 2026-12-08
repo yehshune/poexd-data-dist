@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-08T12:21:30.953Z",
-  "sourceCommit": "4740c575504ee2006d720a8041e90f3be4555f33",
+  "generatedAt": "2026-12-08T17:09:05.147Z",
+  "sourceCommit": "53e424090806490ad3fd43410fe86430cfd9757a",
   "games": {
     "poe1": {
       "patchVersion": "3.30.0.6"
@@ -12,39 +12,270 @@
   },
   "batches": {
     "poe2/game": {
-      "builtAt": "2026-12-08T12:19:11.574Z",
+      "builtAt": "2026-12-08T17:06:31.678Z",
       "patch": "0.5.5.10",
       "schemaVersion": 1
     },
     "poe1/game": {
-      "builtAt": "2026-12-08T12:19:46.649Z",
+      "builtAt": "2026-12-08T17:06:57.836Z",
       "patch": "3.30.0.6",
       "schemaVersion": 1
     },
     "poe1/mercenary": {
-      "builtAt": "2026-12-08T12:19:48.604Z",
+      "builtAt": "2026-12-08T17:06:59.311Z",
       "patch": "3.30.0.6",
       "schemaVersion": 1
     },
     "poe1/trade-filters": {
-      "builtAt": "2026-12-08T12:21:01.119Z",
+      "builtAt": "2026-12-08T17:08:32.654Z",
       "schemaVersion": 1
     },
     "poe2/trade-filters": {
-      "builtAt": "2026-12-08T12:21:01.119Z",
+      "builtAt": "2026-12-08T17:08:32.654Z",
       "schemaVersion": 1
     },
     "market": {
-      "builtAt": "2026-12-08T12:21:28.339Z",
+      "builtAt": "2026-12-08T17:09:02.748Z",
       "schemaVersion": 1
     },
     "folder-icons": {
-      "builtAt": "2026-12-08T12:19:55.501Z",
+      "builtAt": "2026-12-08T17:07:28.354Z",
+      "patch": "3.30.0.6+0.5.5.10",
+      "schemaVersion": 1
+    },
+    "filter-shortcut-icons": {
+      "builtAt": "2026-12-08T17:07:30.074Z",
       "patch": "3.30.0.6+0.5.5.10",
       "schemaVersion": 1
     }
   },
   "files": {
+    "filter-shortcut-icons/index.json": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "03293e52ebccf7b584edb25327663e72a79acf6395902a89acf2c4d2e413f786",
+      "bytes": 13657,
+      "schema": 1
+    },
+    "filter-shortcut-icons/poe1-coin.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "3c720b2a8b36bccaadb62c562589c834e6a1523da92e3b719b242afd661881e3",
+      "bytes": 2830
+    },
+    "filter-shortcut-icons/poe1-dex.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "e14ebffe597ecef364827c5b2c5398a8828771dd0c5b0c92036c5be4e9191a94",
+      "bytes": 2686
+    },
+    "filter-shortcut-icons/poe1-foil.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "6f207d0aabef2a21e485332c89ca371ba70475c0b05826d8658334d2f38446b1",
+      "bytes": 4020
+    },
+    "filter-shortcut-icons/poe1-fracturing.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "b305814326cc46960527dd7f79f5f9df1dc4b3688f8b2160e258dcde02e3de30",
+      "bytes": 3486
+    },
+    "filter-shortcut-icons/poe1-gem-transfigured.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "452e5abbeb348a36ad889201195a352cad1580304a0aa31e51d3718e613cd716",
+      "bytes": 4330
+    },
+    "filter-shortcut-icons/poe1-gem-xp.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "db869ced137b88ef68f127407c0a19af2bbbfb0234385478126f1bb963f0b28c",
+      "bytes": 3176
+    },
+    "filter-shortcut-icons/poe1-int.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "2a2957038b3037293c781706cf0dc4f8e46779264c44f82d28abde537214cb6b",
+      "bytes": 2450
+    },
+    "filter-shortcut-icons/poe1-links.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "8d971fe6e359b260727395d16fd99ad343bdcdf44b281f50aff6df8dc4ae61b0",
+      "bytes": 2920
+    },
+    "filter-shortcut-icons/poe1-regal.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "5b0a25b8806fd5f850a8e0e702ffb111cddc83047b15983387dcbd29968df7ae",
+      "bytes": 2812
+    },
+    "filter-shortcut-icons/poe1-searing.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "259040aa54ba80abfe674f02bdf2daf281322ff3188f7bfbf091feccdf8e7a58",
+      "bytes": 3520
+    },
+    "filter-shortcut-icons/poe1-sockets.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "33f7772397878c7ce6abc2224767b0d74c80c2d125ff0f4742878b59377f9ecd",
+      "bytes": 3076
+    },
+    "filter-shortcut-icons/poe1-split.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "3c2c70ee51d810d20e9f99ebcdf43cdb83c126694c4ce4456c6f273506aa28c9",
+      "bytes": 3086
+    },
+    "filter-shortcut-icons/poe1-str.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "4fb9fd38db14b3e816447e3ae4d3bfa536c6ac50961c5e3c9eb4fe6decf6becd",
+      "bytes": 2114
+    },
+    "filter-shortcut-icons/poe1-tangled.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "b55a1e3113866925f3356d9f7fc16acf516284b3229b89880cccabdc8811a406",
+      "bytes": 4238
+    },
+    "filter-shortcut-icons/poe1-twice-corrupted.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "0ea0ded99738fdaa9d6743e00858c0f92487e3551d6b4082b75a1fd1c7e467a9",
+      "bytes": 3598
+    },
+    "filter-shortcut-icons/poe1-veiled.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "133c681b03687de14fc03d557b7be6762adce0173fc03ae6e2d35383b329c5f4",
+      "bytes": 4008
+    },
+    "filter-shortcut-icons/poe1-whetstone.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "2ec3c45c6a5991458c58da8b0a62ce5d9965d6ebc444a1d709c90b34403cc9c3",
+      "bytes": 2272
+    },
+    "filter-shortcut-icons/poe1-wisdom.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "e868218eff296bca10ff4742731b2e05bfa0a105b06ba1b202352bf63ef40d45",
+      "bytes": 3196
+    },
+    "filter-shortcut-icons/poe2-alchemy.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "1f4955743aa31662b79fdf72414ce7b3561f19988d0b9d56af9a6f69cfbb5da2",
+      "bytes": 3878
+    },
+    "filter-shortcut-icons/poe2-armour.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "0c7145f95b39641814ae2a0119b3b64bfebaf18ba1ff90d74fe5cdaba72192d5",
+      "bytes": 2462
+    },
+    "filter-shortcut-icons/poe2-artificer.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "d9e558e61caa9f3c75a636c184a2f0e3fdf88fdd17deb17bb7fdb6d254d8ced3",
+      "bytes": 3354
+    },
+    "filter-shortcut-icons/poe2-block.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "e4facd670ada7642ac40bf38d2f8ddcf6d4b899dcbc60624e935154ec65e99ce",
+      "bytes": 1874
+    },
+    "filter-shortcut-icons/poe2-chaos.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "d1fe589bacca399ff992da9dd0a92b789ee0a366003707d7cddb819cdf6896e9",
+      "bytes": 4190
+    },
+    "filter-shortcut-icons/poe2-coin.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "3c720b2a8b36bccaadb62c562589c834e6a1523da92e3b719b242afd661881e3",
+      "bytes": 2830
+    },
+    "filter-shortcut-icons/poe2-damage.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "915748564fc3c7b2cdd488ef538976b53fab92e6efdb17eac4c65d52c0d8f408",
+      "bytes": 1760
+    },
+    "filter-shortcut-icons/poe2-desecrated.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "b6e8c2069f19a2a6ec707e67a900e50a2ff9331ba5b111ef47b9a073b1c0df80",
+      "bytes": 4210
+    },
+    "filter-shortcut-icons/poe2-dex.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "da51f0e0620b5cdeefb687593021b729b64e22c9592e89ee04b030c5708a1239",
+      "bytes": 3502
+    },
+    "filter-shortcut-icons/poe2-divine.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "681f6e884a540de270b1e95e6804bf21a6720e003792b7f58ee2cbbb41814f55",
+      "bytes": 3608
+    },
+    "filter-shortcut-icons/poe2-exalted.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "6e35991fd3a03f096eba09282ec43d49a024fd529f565e0bf3c6f26cf61d7971",
+      "bytes": 4112
+    },
+    "filter-shortcut-icons/poe2-fracturing.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "bfff3cf205ace3c8cfa7add209120b9c8df65fca90d5ef255f72be9ca7fa4c14",
+      "bytes": 3570
+    },
+    "filter-shortcut-icons/poe2-gcp.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "a4358042c652a52cd7402619daa10117404855682c67f295c37853d1b00df5a3",
+      "bytes": 3346
+    },
+    "filter-shortcut-icons/poe2-gem-level.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "366931acad10378dac6567ceed15287a160b0652bbedc2ea6462f827f9402376",
+      "bytes": 4488
+    },
+    "filter-shortcut-icons/poe2-int.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "113a62a6bf0621e534b2a1eec89f5ba16a677fa9dfe789593c8a56377698d103",
+      "bytes": 3590
+    },
+    "filter-shortcut-icons/poe2-mirror.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "7c0fc423b8159e7b3803f9c4747dd7d752d1e5d7567bf39528b9bb5b25225e0e",
+      "bytes": 3730
+    },
+    "filter-shortcut-icons/poe2-regal.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "abc5a300e573c986075e415440f16661bae912560f177e8774ecd09bdc58ea7a",
+      "bytes": 4192
+    },
+    "filter-shortcut-icons/poe2-sanctified.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "c29c3ee51e7aed135163722a5c95740808031a6320ab00e246e06d4f312f6005",
+      "bytes": 3194
+    },
+    "filter-shortcut-icons/poe2-sockets.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "ddf724712f08e8417c4b272c3424ee3af97cb6f51cf18cb23df244376243d662",
+      "bytes": 3888
+    },
+    "filter-shortcut-icons/poe2-spirit.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "a16110c4d6548f67dd9113a58719a2d886874e5814e131294c478be4016bec3d",
+      "bytes": 4310
+    },
+    "filter-shortcut-icons/poe2-str.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "97b4ee77d71ba1659bdc128077b49ddfe64fc83dc820b218f56c778871c43e50",
+      "bytes": 3544
+    },
+    "filter-shortcut-icons/poe2-twice-corrupted.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "0ea0ded99738fdaa9d6743e00858c0f92487e3551d6b4082b75a1fd1c7e467a9",
+      "bytes": 3598
+    },
+    "filter-shortcut-icons/poe2-vaal.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "8d8a451479ed2e9c5681fbae7a50056a25a3c947fcd45ee02222d6fb9d52bc94",
+      "bytes": 4150
+    },
+    "filter-shortcut-icons/poe2-veiled.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "1e127e2b32068e765f11ea29950007d34558d9e3a9d11c8d7f674b6e0661fef7",
+      "bytes": 5520
+    },
+    "filter-shortcut-icons/poe2-whetstone.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "49c359aa7ee870d38d6bd733508603e92176dbd41b7eb9987b14718e9638956b",
+      "bytes": 3542
+    },
+    "filter-shortcut-icons/poe2-wisdom.webp": {
+      "batch": "filter-shortcut-icons",
+      "sha256": "f018b1226ca668913853e4d6ba0db783d7da605b8e1d4f94e858ae8c1f1d44f2",
+      "bytes": 3862
+    },
     "folder-icons/atlas-abyss.webp": {
       "batch": "folder-icons",
       "sha256": "7dc64aab57fa8b9846170c3fbff853924f5b80d6cbef073196aaf2cd048885ed",
@@ -549,14 +780,14 @@
     },
     "locales/zh-CN/trade-ui.json": {
       "batch": "market",
-      "sha256": "91f19ead4c2d96c74eb9473865d37f7603993e1c330b0fb0b34e32703693c26b",
-      "bytes": 74420,
+      "sha256": "bb7e7e5d5618467eb927393a1be5bd015ad89e4ed1f2a10d98e47a5f4debbda3",
+      "bytes": 74564,
       "schema": 1
     },
     "locales/zh-TW/trade-ui.json": {
       "batch": "market",
-      "sha256": "1a2e22cf3e3095a82a9475eb4952fb3028d2984b7e735e0af1fc3eb19e17a217",
-      "bytes": 56424,
+      "sha256": "4c43f14a2c97c565a4e3461fa91d9770ba60414abb0516e60d2ac3d3375acaf3",
+      "bytes": 56479,
       "schema": 1
     },
     "poe1/base-stats.json": {
@@ -951,8 +1182,8 @@
     },
     "poe1/locales/zh-TW/trade-stats.json": {
       "batch": "market",
-      "sha256": "12f74517fe3edab37ff16aa8d03e9816880f8838fd2eb613cb2b2c1fe6c247d3",
-      "bytes": 1408101,
+      "sha256": "dccfadc3999c9693579faa349fc76fd316996f861e5b4f84da963b68f2c4683c",
+      "bytes": 1408192,
       "schema": 1
     },
     "poe1/mercenary.json": {
