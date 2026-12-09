@@ -1,0 +1,6 @@
+# 圖示隨擴充打包，不走 Cloudflare 的 Data Update
+game-icons/
+folder-icons/
+filter-shortcut-icons/
+poe2/icons/
+art/

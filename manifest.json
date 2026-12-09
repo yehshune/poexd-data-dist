@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-08T17:09:05.147Z",
-  "sourceCommit": "53e424090806490ad3fd43410fe86430cfd9757a",
+  "generatedAt": "2026-12-09T07:16:05.371Z",
+  "sourceCommit": "f71b45f1c0af8fb13be62dd5d98345784fb17e38",
   "games": {
     "poe1": {
       "patchVersion": "3.30.0.6"
@@ -12,765 +12,814 @@
   },
   "batches": {
     "poe2/game": {
-      "builtAt": "2026-12-08T17:06:31.678Z",
+      "builtAt": "2026-12-09T07:13:44.491Z",
       "patch": "0.5.5.10",
       "schemaVersion": 1
     },
     "poe1/game": {
-      "builtAt": "2026-12-08T17:06:57.836Z",
+      "builtAt": "2026-12-09T07:14:14.368Z",
       "patch": "3.30.0.6",
       "schemaVersion": 1
     },
     "poe1/mercenary": {
-      "builtAt": "2026-12-08T17:06:59.311Z",
+      "builtAt": "2026-12-09T07:14:15.401Z",
       "patch": "3.30.0.6",
       "schemaVersion": 1
     },
     "poe1/trade-filters": {
-      "builtAt": "2026-12-08T17:08:32.654Z",
+      "builtAt": "2026-12-09T07:15:32.549Z",
       "schemaVersion": 1
     },
     "poe2/trade-filters": {
-      "builtAt": "2026-12-08T17:08:32.654Z",
+      "builtAt": "2026-12-09T07:15:32.550Z",
       "schemaVersion": 1
     },
     "market": {
-      "builtAt": "2026-12-08T17:09:02.748Z",
+      "builtAt": "2026-12-09T07:16:02.076Z",
       "schemaVersion": 1
     },
-    "folder-icons": {
-      "builtAt": "2026-12-08T17:07:28.354Z",
-      "patch": "3.30.0.6+0.5.5.10",
-      "schemaVersion": 1
-    },
-    "filter-shortcut-icons": {
-      "builtAt": "2026-12-08T17:07:30.074Z",
+    "game-icons": {
+      "builtAt": "2026-12-09T07:14:30.655Z",
       "patch": "3.30.0.6+0.5.5.10",
       "schemaVersion": 1
     }
   },
   "files": {
-    "filter-shortcut-icons/index.json": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "03293e52ebccf7b584edb25327663e72a79acf6395902a89acf2c4d2e413f786",
-      "bytes": 13657,
-      "schema": 1
-    },
-    "filter-shortcut-icons/poe1-coin.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "3c720b2a8b36bccaadb62c562589c834e6a1523da92e3b719b242afd661881e3",
-      "bytes": 2830
-    },
-    "filter-shortcut-icons/poe1-dex.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "e14ebffe597ecef364827c5b2c5398a8828771dd0c5b0c92036c5be4e9191a94",
-      "bytes": 2686
-    },
-    "filter-shortcut-icons/poe1-foil.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "6f207d0aabef2a21e485332c89ca371ba70475c0b05826d8658334d2f38446b1",
-      "bytes": 4020
-    },
-    "filter-shortcut-icons/poe1-fracturing.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "b305814326cc46960527dd7f79f5f9df1dc4b3688f8b2160e258dcde02e3de30",
-      "bytes": 3486
-    },
-    "filter-shortcut-icons/poe1-gem-transfigured.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "452e5abbeb348a36ad889201195a352cad1580304a0aa31e51d3718e613cd716",
-      "bytes": 4330
-    },
-    "filter-shortcut-icons/poe1-gem-xp.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "db869ced137b88ef68f127407c0a19af2bbbfb0234385478126f1bb963f0b28c",
-      "bytes": 3176
-    },
-    "filter-shortcut-icons/poe1-int.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "2a2957038b3037293c781706cf0dc4f8e46779264c44f82d28abde537214cb6b",
-      "bytes": 2450
-    },
-    "filter-shortcut-icons/poe1-links.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "8d971fe6e359b260727395d16fd99ad343bdcdf44b281f50aff6df8dc4ae61b0",
-      "bytes": 2920
-    },
-    "filter-shortcut-icons/poe1-regal.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "5b0a25b8806fd5f850a8e0e702ffb111cddc83047b15983387dcbd29968df7ae",
-      "bytes": 2812
-    },
-    "filter-shortcut-icons/poe1-searing.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "259040aa54ba80abfe674f02bdf2daf281322ff3188f7bfbf091feccdf8e7a58",
-      "bytes": 3520
-    },
-    "filter-shortcut-icons/poe1-sockets.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "33f7772397878c7ce6abc2224767b0d74c80c2d125ff0f4742878b59377f9ecd",
-      "bytes": 3076
-    },
-    "filter-shortcut-icons/poe1-split.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "3c2c70ee51d810d20e9f99ebcdf43cdb83c126694c4ce4456c6f273506aa28c9",
-      "bytes": 3086
-    },
-    "filter-shortcut-icons/poe1-str.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "4fb9fd38db14b3e816447e3ae4d3bfa536c6ac50961c5e3c9eb4fe6decf6becd",
-      "bytes": 2114
-    },
-    "filter-shortcut-icons/poe1-tangled.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "b55a1e3113866925f3356d9f7fc16acf516284b3229b89880cccabdc8811a406",
-      "bytes": 4238
-    },
-    "filter-shortcut-icons/poe1-twice-corrupted.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "0ea0ded99738fdaa9d6743e00858c0f92487e3551d6b4082b75a1fd1c7e467a9",
-      "bytes": 3598
-    },
-    "filter-shortcut-icons/poe1-veiled.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "133c681b03687de14fc03d557b7be6762adce0173fc03ae6e2d35383b329c5f4",
-      "bytes": 4008
-    },
-    "filter-shortcut-icons/poe1-whetstone.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "2ec3c45c6a5991458c58da8b0a62ce5d9965d6ebc444a1d709c90b34403cc9c3",
-      "bytes": 2272
-    },
-    "filter-shortcut-icons/poe1-wisdom.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "e868218eff296bca10ff4742731b2e05bfa0a105b06ba1b202352bf63ef40d45",
-      "bytes": 3196
-    },
-    "filter-shortcut-icons/poe2-alchemy.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "1f4955743aa31662b79fdf72414ce7b3561f19988d0b9d56af9a6f69cfbb5da2",
-      "bytes": 3878
-    },
-    "filter-shortcut-icons/poe2-armour.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "0c7145f95b39641814ae2a0119b3b64bfebaf18ba1ff90d74fe5cdaba72192d5",
-      "bytes": 2462
-    },
-    "filter-shortcut-icons/poe2-artificer.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "d9e558e61caa9f3c75a636c184a2f0e3fdf88fdd17deb17bb7fdb6d254d8ced3",
-      "bytes": 3354
-    },
-    "filter-shortcut-icons/poe2-block.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "e4facd670ada7642ac40bf38d2f8ddcf6d4b899dcbc60624e935154ec65e99ce",
-      "bytes": 1874
-    },
-    "filter-shortcut-icons/poe2-chaos.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "d1fe589bacca399ff992da9dd0a92b789ee0a366003707d7cddb819cdf6896e9",
-      "bytes": 4190
-    },
-    "filter-shortcut-icons/poe2-coin.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "3c720b2a8b36bccaadb62c562589c834e6a1523da92e3b719b242afd661881e3",
-      "bytes": 2830
-    },
-    "filter-shortcut-icons/poe2-damage.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "915748564fc3c7b2cdd488ef538976b53fab92e6efdb17eac4c65d52c0d8f408",
-      "bytes": 1760
-    },
-    "filter-shortcut-icons/poe2-desecrated.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "b6e8c2069f19a2a6ec707e67a900e50a2ff9331ba5b111ef47b9a073b1c0df80",
-      "bytes": 4210
-    },
-    "filter-shortcut-icons/poe2-dex.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "da51f0e0620b5cdeefb687593021b729b64e22c9592e89ee04b030c5708a1239",
-      "bytes": 3502
-    },
-    "filter-shortcut-icons/poe2-divine.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "681f6e884a540de270b1e95e6804bf21a6720e003792b7f58ee2cbbb41814f55",
-      "bytes": 3608
-    },
-    "filter-shortcut-icons/poe2-exalted.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "6e35991fd3a03f096eba09282ec43d49a024fd529f565e0bf3c6f26cf61d7971",
-      "bytes": 4112
-    },
-    "filter-shortcut-icons/poe2-fracturing.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "bfff3cf205ace3c8cfa7add209120b9c8df65fca90d5ef255f72be9ca7fa4c14",
-      "bytes": 3570
-    },
-    "filter-shortcut-icons/poe2-gcp.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "a4358042c652a52cd7402619daa10117404855682c67f295c37853d1b00df5a3",
-      "bytes": 3346
-    },
-    "filter-shortcut-icons/poe2-gem-level.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "366931acad10378dac6567ceed15287a160b0652bbedc2ea6462f827f9402376",
-      "bytes": 4488
-    },
-    "filter-shortcut-icons/poe2-int.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "113a62a6bf0621e534b2a1eec89f5ba16a677fa9dfe789593c8a56377698d103",
-      "bytes": 3590
-    },
-    "filter-shortcut-icons/poe2-mirror.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "7c0fc423b8159e7b3803f9c4747dd7d752d1e5d7567bf39528b9bb5b25225e0e",
-      "bytes": 3730
-    },
-    "filter-shortcut-icons/poe2-regal.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "abc5a300e573c986075e415440f16661bae912560f177e8774ecd09bdc58ea7a",
-      "bytes": 4192
-    },
-    "filter-shortcut-icons/poe2-sanctified.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "c29c3ee51e7aed135163722a5c95740808031a6320ab00e246e06d4f312f6005",
-      "bytes": 3194
-    },
-    "filter-shortcut-icons/poe2-sockets.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "ddf724712f08e8417c4b272c3424ee3af97cb6f51cf18cb23df244376243d662",
-      "bytes": 3888
-    },
-    "filter-shortcut-icons/poe2-spirit.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "a16110c4d6548f67dd9113a58719a2d886874e5814e131294c478be4016bec3d",
-      "bytes": 4310
-    },
-    "filter-shortcut-icons/poe2-str.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "97b4ee77d71ba1659bdc128077b49ddfe64fc83dc820b218f56c778871c43e50",
-      "bytes": 3544
-    },
-    "filter-shortcut-icons/poe2-twice-corrupted.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "0ea0ded99738fdaa9d6743e00858c0f92487e3551d6b4082b75a1fd1c7e467a9",
-      "bytes": 3598
-    },
-    "filter-shortcut-icons/poe2-vaal.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "8d8a451479ed2e9c5681fbae7a50056a25a3c947fcd45ee02222d6fb9d52bc94",
-      "bytes": 4150
-    },
-    "filter-shortcut-icons/poe2-veiled.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "1e127e2b32068e765f11ea29950007d34558d9e3a9d11c8d7f674b6e0661fef7",
-      "bytes": 5520
-    },
-    "filter-shortcut-icons/poe2-whetstone.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "49c359aa7ee870d38d6bd733508603e92176dbd41b7eb9987b14718e9638956b",
-      "bytes": 3542
-    },
-    "filter-shortcut-icons/poe2-wisdom.webp": {
-      "batch": "filter-shortcut-icons",
-      "sha256": "f018b1226ca668913853e4d6ba0db783d7da605b8e1d4f94e858ae8c1f1d44f2",
-      "bytes": 3862
-    },
-    "folder-icons/atlas-abyss.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-abyss.webp": {
+      "batch": "game-icons",
       "sha256": "7dc64aab57fa8b9846170c3fbff853924f5b80d6cbef073196aaf2cd048885ed",
       "bytes": 3118
     },
-    "folder-icons/atlas-boss.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-boss.webp": {
+      "batch": "game-icons",
       "sha256": "6e71311b37d903a4ce9e7a566677a22ae1d7797802adc505bde5d6fdd3d928b8",
       "bytes": 3794
     },
-    "folder-icons/atlas-breach.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-breach.webp": {
+      "batch": "game-icons",
       "sha256": "afee3edca9e30a6281e4b6d989203474d2872a32378e48ceaca0dd3ad34cf205",
       "bytes": 3196
     },
-    "folder-icons/atlas-corruption.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-corruption.webp": {
+      "batch": "game-icons",
       "sha256": "6ebdabcfe9dfc9d515ab39b40e6f3f6c7c8b4a1f930a44fce0a4fe5383fbfb8e",
       "bytes": 3068
     },
-    "folder-icons/atlas-delirium.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-delirium.webp": {
+      "batch": "game-icons",
       "sha256": "e7ea3a22f3296e3ddb089e903a487ad34428258e8dea62c02a07a10274db19d5",
       "bytes": 3396
     },
-    "folder-icons/atlas-essence.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-essence.webp": {
+      "batch": "game-icons",
       "sha256": "79ba69572702d250de96b17af2c904ebc61d5ae8634d5473d7f8948be3e8e7f2",
       "bytes": 2880
     },
-    "folder-icons/atlas-expedition.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-expedition.webp": {
+      "batch": "game-icons",
       "sha256": "36cff013d7dbef1250c06087b486d1651720dcf6cf64ae22b781466d96e7989b",
       "bytes": 3428
     },
-    "folder-icons/atlas-hideout.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-hideout.webp": {
+      "batch": "game-icons",
       "sha256": "c4b5ef9ee46f982aebbd98295612574555568efdaa1cc2119a97c27bb21e1cf1",
       "bytes": 3044
     },
-    "folder-icons/atlas-incursion.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-incursion.webp": {
+      "batch": "game-icons",
       "sha256": "f0a1ba2001d67edd3112a065688b978d68482800310585ac872e1450f6240447",
       "bytes": 3078
     },
-    "folder-icons/atlas-ritual.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-ritual.webp": {
+      "batch": "game-icons",
       "sha256": "db6690b25fcaf3e4e15cb435e0c367efa9830c780133e694716cfafc477dec2b",
       "bytes": 3386
     },
-    "folder-icons/atlas-rogue-exile.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-rogue-exile.webp": {
+      "batch": "game-icons",
       "sha256": "b1ac12868418472553b86055f1f6668a7e8a1d67bc707a3deeb0937523305152",
       "bytes": 3104
     },
-    "folder-icons/atlas-seer.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-seer.webp": {
+      "batch": "game-icons",
       "sha256": "83f9924a4864a31ec0c99d444466dabf0cfde19b7e38356b4ea0013834a9955d",
       "bytes": 2824
     },
-    "folder-icons/atlas-shrine.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-shrine.webp": {
+      "batch": "game-icons",
       "sha256": "cce66608eeda283cb70c743d09d6e65c46070eb5afdf22d78b3f39427ff9a377",
       "bytes": 2910
     },
-    "folder-icons/atlas-strongbox.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-strongbox.webp": {
+      "batch": "game-icons",
       "sha256": "049750312ef7c2a1f27b015406601afca2ba769f20874b79e00ac87df2791867",
       "bytes": 3074
     },
-    "folder-icons/atlas-trader.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-trader.webp": {
+      "batch": "game-icons",
       "sha256": "ced7284b4227e83fc2dc755b9da399d056984f6efd13e0c5a70f793444d5f02f",
       "bytes": 2908
     },
-    "folder-icons/atlas-unique-map.webp": {
-      "batch": "folder-icons",
+    "game-icons/atlas-unique-map.webp": {
+      "batch": "game-icons",
       "sha256": "d7b3b8892bb917f9d6d3fc998e104fa5a5364376c1034c3614374102346b5163",
       "bytes": 3282
     },
-    "folder-icons/index.json": {
-      "batch": "folder-icons",
-      "sha256": "85b84dd4b53df25e8d7277e8cb9b973cfffcaa35b94c58bb9593b2a1515b284d",
-      "bytes": 30650,
+    "game-icons/index.json": {
+      "batch": "game-icons",
+      "sha256": "2ebff6b6ff34d45de3714d282923da53b23bdcac832b1fcad0b15bc2ffda6333",
+      "bytes": 41771,
       "schema": 1
     },
-    "folder-icons/item-alchemy.webp": {
-      "batch": "folder-icons",
+    "game-icons/item-coin.webp": {
+      "batch": "game-icons",
+      "sha256": "be5e4f932c6e6110e319c8f132630145d7a8082608933ec915b50fac21f14aad",
+      "bytes": 2990
+    },
+    "game-icons/item-dex.webp": {
+      "batch": "game-icons",
+      "sha256": "e5f1acddd57f3ad51beb84d4fef4b5a27cd52a4bbf5f1729150fee359dbf3c25",
+      "bytes": 2030
+    },
+    "game-icons/item-int.webp": {
+      "batch": "game-icons",
+      "sha256": "13a220004047baaed43f0fb93ce480ed84657b24799da822fdd306f596ff29a8",
+      "bytes": 1970
+    },
+    "game-icons/item-item-level.webp": {
+      "batch": "game-icons",
+      "sha256": "0e71f83e1547bc3556b8d7e82f2041d4b282d479725d07b344e0aad9b0286ec0",
+      "bytes": 3552
+    },
+    "game-icons/item-str.webp": {
+      "batch": "game-icons",
+      "sha256": "4c2f3372b539ae88a282d221466c282caf70d8988e6f1d5226473d4d6e825978",
+      "bytes": 2056
+    },
+    "game-icons/item-twice-corrupted.webp": {
+      "batch": "game-icons",
+      "sha256": "abfbbe081dd76324a6862e33ca7c0262e16d1d44d406cadef19092e747f508d4",
+      "bytes": 3802
+    },
+    "game-icons/poe1-alchemy.webp": {
+      "batch": "game-icons",
       "sha256": "fb1afdcbd88a2114e872627c5a83a0de0d6f267bab66f7b1afde2dee5ca00e8a",
       "bytes": 3480
     },
-    "folder-icons/item-amulet.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-amulet.webp": {
+      "batch": "game-icons",
       "sha256": "07c584cf4f69bd91c64340c51f620a0847cad8be19ffcb59118968b95ff40476",
       "bytes": 3348
     },
-    "folder-icons/item-armour.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-armour.webp": {
+      "batch": "game-icons",
       "sha256": "5836660ab08206fe013f8d5a3e7cd7995445e14c7b1ca1f7aeeb320f6edb2e92",
       "bytes": 3384
     },
-    "folder-icons/item-belt.webp": {
-      "batch": "folder-icons",
-      "sha256": "db6ba10f56cbaa849e4de05b6fdc22d4b0793d1138cfe9c03526396723acf4d4",
-      "bytes": 2330
-    },
-    "folder-icons/item-boots.webp": {
-      "batch": "folder-icons",
-      "sha256": "e7cd95bcbbf0e0a8f9abf801a96b1b9456bf3d0e08864870fa9dd3d5ebce677d",
-      "bytes": 2800
-    },
-    "folder-icons/item-chaos.webp": {
-      "batch": "folder-icons",
-      "sha256": "47002903a25d5eb9d7adccb5c43b5c7f5ef42c570dd978960b98fde899fb2a21",
-      "bytes": 3828
-    },
-    "folder-icons/item-cluster-jewel.webp": {
-      "batch": "folder-icons",
-      "sha256": "c8f66bfab0ee114e868ac69c744beb1e79a78678da7aae995043bf729846276a",
-      "bytes": 5354
-    },
-    "folder-icons/item-divine.webp": {
-      "batch": "folder-icons",
-      "sha256": "ad2a0b0804da4c1a36952a97648987653466b58268aeff582d6f321262b517d0",
-      "bytes": 3296
-    },
-    "folder-icons/item-essence.webp": {
-      "batch": "folder-icons",
-      "sha256": "62269002f3ac3960ad330124e70a37a6c3a185b3e80d00d8537e707177a7f35a",
-      "bytes": 4692
-    },
-    "folder-icons/item-exalted.webp": {
-      "batch": "folder-icons",
-      "sha256": "691410b036142ee59edb856a45f87b588f28b839b51441d0ed4fb96eee5e44cf",
-      "bytes": 3556
-    },
-    "folder-icons/item-gcp.webp": {
-      "batch": "folder-icons",
-      "sha256": "005cb1d7d9367318119e3d401847b919d754269cc453e586644a0ccc8b41ace3",
-      "bytes": 3198
-    },
-    "folder-icons/item-gem.webp": {
-      "batch": "folder-icons",
-      "sha256": "f2b91507bb74a9cda25a130648ebb8999f4b1c342a145b28a95d3666c37c5ccf",
-      "bytes": 3790
-    },
-    "folder-icons/item-gloves.webp": {
-      "batch": "folder-icons",
-      "sha256": "efbdd5cac488513ef7962ac99ba2fd812e17cb0fdf8bcd46870cbbaae30b385a",
-      "bytes": 3258
-    },
-    "folder-icons/item-helmet.webp": {
-      "batch": "folder-icons",
-      "sha256": "1510bef4979b3eb9ff9353bbcf973cf214c8f6e2006b77754f8fcf3d04863853",
-      "bytes": 2754
-    },
-    "folder-icons/item-jewel.webp": {
-      "batch": "folder-icons",
-      "sha256": "a166dd6e4644cd751d3fb3c799aa038c0cee7a84bba8add1900718bbcf846fce",
-      "bytes": 3824
-    },
-    "folder-icons/item-map.webp": {
-      "batch": "folder-icons",
-      "sha256": "07bab6d1b6548a9e9088dbb6cc02981bb1fab4afd2784c661cb3738d15a741a6",
-      "bytes": 2764
-    },
-    "folder-icons/item-mirror.webp": {
-      "batch": "folder-icons",
-      "sha256": "25e74a1e205ff00493c826072bbe73cf494b77edad0604f4f88c52c4518dfd58",
-      "bytes": 3684
-    },
-    "folder-icons/item-ring.webp": {
-      "batch": "folder-icons",
-      "sha256": "bafc331449268e40d665156982a8e7de5a96df3f8d30a8ba4035bad5e041c094",
-      "bytes": 2956
-    },
-    "folder-icons/item-scarab.webp": {
-      "batch": "folder-icons",
-      "sha256": "6056819619dd901a567297854e59ac496b117f11b94b4208f19f45d92e7fd5b5",
-      "bytes": 4548
-    },
-    "folder-icons/item-shield.webp": {
-      "batch": "folder-icons",
-      "sha256": "5b05b2b394c30f60aad072e766d8a63f18e6baac890c79d896aabbe2e137f78d",
-      "bytes": 2336
-    },
-    "folder-icons/item-vaal.webp": {
-      "batch": "folder-icons",
-      "sha256": "cb104db17ddb297c6f5dbb7dee9488514060359c690526a4361e2a2c55aede2e",
-      "bytes": 3538
-    },
-    "folder-icons/item-waystone.webp": {
-      "batch": "folder-icons",
-      "sha256": "481ee40448bd8fb8e458cd17152fe4166a85443698f610d4e0cd70e217f99b48",
-      "bytes": 4344
-    },
-    "folder-icons/item-weapon.webp": {
-      "batch": "folder-icons",
-      "sha256": "2e568466611cf21fb4695a271653d21a09f4ef675818e4731e95c7ca377ba68c",
-      "bytes": 1608
-    },
-    "folder-icons/poe1-asc-ascendant.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-ascendant.webp": {
+      "batch": "game-icons",
       "sha256": "d8c675d21d6c8c2368cfa7abd188f2a39c7a434a23cbbd184c1f5903407e3fcb",
       "bytes": 3222
     },
-    "folder-icons/poe1-asc-assassin.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-assassin.webp": {
+      "batch": "game-icons",
       "sha256": "e6fd56fc7422e2732b901740231779144c226a595d5ef00651414cce1923d993",
       "bytes": 1816
     },
-    "folder-icons/poe1-asc-berserker.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-berserker.webp": {
+      "batch": "game-icons",
       "sha256": "e9d14b16042284adf7a146a8b563af95de13e281df839a75d245a2783d580d9b",
       "bytes": 3258
     },
-    "folder-icons/poe1-asc-champion.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-champion.webp": {
+      "batch": "game-icons",
       "sha256": "116d8bd64d51264057cd487d006835fd6903fb27c705db8580688b4057b45a00",
       "bytes": 3604
     },
-    "folder-icons/poe1-asc-chieftain.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-chieftain.webp": {
+      "batch": "game-icons",
       "sha256": "9a6b3f8bf2ea59942cbceae14459f8de983bbd04446fb838f59c1ee7dadebaa6",
       "bytes": 3210
     },
-    "folder-icons/poe1-asc-deadeye.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-deadeye.webp": {
+      "batch": "game-icons",
       "sha256": "eab71cb6462dea711fcf33a8c16403eceaec51b951324092a722c49a535b8774",
       "bytes": 2826
     },
-    "folder-icons/poe1-asc-elementalist.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-elementalist.webp": {
+      "batch": "game-icons",
       "sha256": "2b577846c1e43534685a067b3edf39315616de5550e6084e9835f8630f415f0a",
       "bytes": 4334
     },
-    "folder-icons/poe1-asc-gladiator.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-gladiator.webp": {
+      "batch": "game-icons",
       "sha256": "1ed357ddf89a4f01d7c71681844434201be865d147fff061d13738363993d146",
       "bytes": 3180
     },
-    "folder-icons/poe1-asc-guardian.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-guardian.webp": {
+      "batch": "game-icons",
       "sha256": "a89534ef6dadf74cc95e651611e3a1d18ca21436c94d5bb0c77131b689e6bd2d",
       "bytes": 3296
     },
-    "folder-icons/poe1-asc-hierophant.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-hierophant.webp": {
+      "batch": "game-icons",
       "sha256": "762025ed0f042c520feaa084b2e2d5aa683b95ced8f17080ffcfb5b8b53351a8",
       "bytes": 2948
     },
-    "folder-icons/poe1-asc-inquisitor.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-inquisitor.webp": {
+      "batch": "game-icons",
       "sha256": "19010ef7f871e2443ce7aecb2d351710122188c8099ee8ac227d0d8f50a8c5a1",
       "bytes": 3394
     },
-    "folder-icons/poe1-asc-juggernaut.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-juggernaut.webp": {
+      "batch": "game-icons",
       "sha256": "e7f11339dbd4b059f93a6cf4f9d94f8d0f101546ac705f79e74a164211faa30e",
       "bytes": 2952
     },
-    "folder-icons/poe1-asc-luminary.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-luminary.webp": {
+      "batch": "game-icons",
       "sha256": "abfd4d6e3b5b5d4263d8dd8a78c6df0a7af7d4f1c3f32b5d764de15bdf4a21d1",
       "bytes": 3776
     },
-    "folder-icons/poe1-asc-necromancer.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-necromancer.webp": {
+      "batch": "game-icons",
       "sha256": "530dcfda5ec2ac7d05c4303373e36c7e5ca76f55743d128a31505773c8a198e3",
       "bytes": 3494
     },
-    "folder-icons/poe1-asc-occultist.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-occultist.webp": {
+      "batch": "game-icons",
       "sha256": "9576548ec70e8f6cf1ce96d47fbfd52f48e829d2bb14eacabf148898f7a24a2f",
       "bytes": 3220
     },
-    "folder-icons/poe1-asc-pathfinder.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-pathfinder.webp": {
+      "batch": "game-icons",
       "sha256": "058a71b93cae8d64dbd718019a2068abc3adf433d33a89e9c092cd733117687f",
       "bytes": 2654
     },
-    "folder-icons/poe1-asc-reliquarian.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-reliquarian.webp": {
+      "batch": "game-icons",
       "sha256": "f1e714021f142032b4dfc1e8941cb1e71a3bb4bda5d17abe0afc9968bbb69c84",
       "bytes": 3138
     },
-    "folder-icons/poe1-asc-saboteur.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-saboteur.webp": {
+      "batch": "game-icons",
       "sha256": "da36afd7b534bcc6e208b56fb17fd6accde25579d7d7513ced8b8517cf6fa360",
       "bytes": 2694
     },
-    "folder-icons/poe1-asc-slayer.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-slayer.webp": {
+      "batch": "game-icons",
       "sha256": "3502d1f8a1a4b9b82faf8c8448b279fe8bc8d58594634f04a890d009576ebdad",
       "bytes": 3828
     },
-    "folder-icons/poe1-asc-trickster.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-trickster.webp": {
+      "batch": "game-icons",
       "sha256": "90c1ed86301aaa93cce2e9bed1ba0626e3ba9bed38d6b6b3a8956f543744b3a1",
       "bytes": 2616
     },
-    "folder-icons/poe1-asc-warden.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-asc-warden.webp": {
+      "batch": "game-icons",
       "sha256": "19ec32f2d380dc28ff148b2c5a152d07bbb6128ee149fa3136ff436a2d5d33ba",
       "bytes": 2734
     },
-    "folder-icons/poe1-class-duelist.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-belt.webp": {
+      "batch": "game-icons",
+      "sha256": "db6ba10f56cbaa849e4de05b6fdc22d4b0793d1138cfe9c03526396723acf4d4",
+      "bytes": 2330
+    },
+    "game-icons/poe1-boots.webp": {
+      "batch": "game-icons",
+      "sha256": "e7cd95bcbbf0e0a8f9abf801a96b1b9456bf3d0e08864870fa9dd3d5ebce677d",
+      "bytes": 2800
+    },
+    "game-icons/poe1-chaos.webp": {
+      "batch": "game-icons",
+      "sha256": "47002903a25d5eb9d7adccb5c43b5c7f5ef42c570dd978960b98fde899fb2a21",
+      "bytes": 3828
+    },
+    "game-icons/poe1-class-duelist.webp": {
+      "batch": "game-icons",
       "sha256": "a9153ac2b51b3aea63c353655a00fde47cdfc14749c95b6482c1d5303f38970b",
       "bytes": 1676
     },
-    "folder-icons/poe1-class-marauder.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-class-marauder.webp": {
+      "batch": "game-icons",
       "sha256": "c97e49cd8870e595f40f9497347b0f9e3fe9862d356474c619d0b33d0ba50783",
       "bytes": 1458
     },
-    "folder-icons/poe1-class-ranger.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-class-ranger.webp": {
+      "batch": "game-icons",
       "sha256": "935cf166856ebfa6abff945174451677423b4611e0f67d19a1bd18e9195f9a57",
       "bytes": 1702
     },
-    "folder-icons/poe1-class-scion.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-class-scion.webp": {
+      "batch": "game-icons",
       "sha256": "a3e69017917fca5878c5cb0c5a3d75faf00aa59b376daee2e08ae79e2e36b8d3",
       "bytes": 1628
     },
-    "folder-icons/poe1-class-shadow.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-class-shadow.webp": {
+      "batch": "game-icons",
       "sha256": "bb28a18fdb00b4a546f47f54c86f41b487e0c2bd5d545484a6d28faaec407d86",
       "bytes": 1694
     },
-    "folder-icons/poe1-class-templar.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-class-templar.webp": {
+      "batch": "game-icons",
       "sha256": "c3dfe6157ff8760b8b6cc22f612145c0e73bd739d39c26a9171b4a21be28fd54",
       "bytes": 1760
     },
-    "folder-icons/poe1-class-witch.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-class-witch.webp": {
+      "batch": "game-icons",
       "sha256": "e26934b70b55186d056b1c45c30abca2117631f69aaccf1825a4a8cf5db57c14",
       "bytes": 1590
     },
-    "folder-icons/poe2-asc-abyssal-lich.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe1-cluster-jewel.webp": {
+      "batch": "game-icons",
+      "sha256": "c8f66bfab0ee114e868ac69c744beb1e79a78678da7aae995043bf729846276a",
+      "bytes": 5354
+    },
+    "game-icons/poe1-crafted.webp": {
+      "batch": "game-icons",
+      "sha256": "babbff89abb1370014a70a45a1fd9fcde47054c1367fba4dcb5543bb78e2d95b",
+      "bytes": 3672
+    },
+    "game-icons/poe1-divine.webp": {
+      "batch": "game-icons",
+      "sha256": "ad2a0b0804da4c1a36952a97648987653466b58268aeff582d6f321262b517d0",
+      "bytes": 3296
+    },
+    "game-icons/poe1-essence.webp": {
+      "batch": "game-icons",
+      "sha256": "62269002f3ac3960ad330124e70a37a6c3a185b3e80d00d8537e707177a7f35a",
+      "bytes": 4692
+    },
+    "game-icons/poe1-exalted.webp": {
+      "batch": "game-icons",
+      "sha256": "691410b036142ee59edb856a45f87b588f28b839b51441d0ed4fb96eee5e44cf",
+      "bytes": 3556
+    },
+    "game-icons/poe1-foil.webp": {
+      "batch": "game-icons",
+      "sha256": "6dc63e7cba0ca8a363a215bac5e960d86eabde1dd50ea6a94367149ff2bbe1ed",
+      "bytes": 4252
+    },
+    "game-icons/poe1-foreseeing.webp": {
+      "batch": "game-icons",
+      "sha256": "d0478840071c9061cf3e025abb996a33ce713c6708dd7267c16918285e678151",
+      "bytes": 3386
+    },
+    "game-icons/poe1-fracturing.webp": {
+      "batch": "game-icons",
+      "sha256": "0da2b29d056582e30fb1f0888cf0e15f9f8faf26941f5daa84cb608659f2ddf8",
+      "bytes": 3670
+    },
+    "game-icons/poe1-fusing.webp": {
+      "batch": "game-icons",
+      "sha256": "a8393788d561cdbc43c64c4f8c9df3726413cd823b34b7f1de8fd7941ae30005",
+      "bytes": 3104
+    },
+    "game-icons/poe1-gcp.webp": {
+      "batch": "game-icons",
+      "sha256": "005cb1d7d9367318119e3d401847b919d754269cc453e586644a0ccc8b41ace3",
+      "bytes": 3198
+    },
+    "game-icons/poe1-gem-transfigured.webp": {
+      "batch": "game-icons",
+      "sha256": "8e036fd3772d47ffde912bc515c2628521882034b02d512a8ec7d78f9e7dc8d7",
+      "bytes": 4480
+    },
+    "game-icons/poe1-gem-xp.webp": {
+      "batch": "game-icons",
+      "sha256": "1d29d0a8ff0ce8b1b401929c333dfb42dc862cca084caa0b66527f3695d873a2",
+      "bytes": 3362
+    },
+    "game-icons/poe1-gem.webp": {
+      "batch": "game-icons",
+      "sha256": "f2b91507bb74a9cda25a130648ebb8999f4b1c342a145b28a95d3666c37c5ccf",
+      "bytes": 3790
+    },
+    "game-icons/poe1-gloves.webp": {
+      "batch": "game-icons",
+      "sha256": "efbdd5cac488513ef7962ac99ba2fd812e17cb0fdf8bcd46870cbbaae30b385a",
+      "bytes": 3258
+    },
+    "game-icons/poe1-helmet.webp": {
+      "batch": "game-icons",
+      "sha256": "1510bef4979b3eb9ff9353bbcf973cf214c8f6e2006b77754f8fcf3d04863853",
+      "bytes": 2754
+    },
+    "game-icons/poe1-jewel.webp": {
+      "batch": "game-icons",
+      "sha256": "a166dd6e4644cd751d3fb3c799aa038c0cee7a84bba8add1900718bbcf846fce",
+      "bytes": 3824
+    },
+    "game-icons/poe1-jeweller.webp": {
+      "batch": "game-icons",
+      "sha256": "6ff0ec2ef0435cfbe1d3ade29b10face06317197cddcdb60d8318d6cda439b7f",
+      "bytes": 3268
+    },
+    "game-icons/poe1-map.webp": {
+      "batch": "game-icons",
+      "sha256": "07bab6d1b6548a9e9088dbb6cc02981bb1fab4afd2784c661cb3738d15a741a6",
+      "bytes": 2764
+    },
+    "game-icons/poe1-mirror.webp": {
+      "batch": "game-icons",
+      "sha256": "25e74a1e205ff00493c826072bbe73cf494b77edad0604f4f88c52c4518dfd58",
+      "bytes": 3684
+    },
+    "game-icons/poe1-rarity.webp": {
+      "batch": "game-icons",
+      "sha256": "704c7d9fa5f6877f2362301f0d6629c86a46e3992e77661b938351b96e222a4b",
+      "bytes": 3722
+    },
+    "game-icons/poe1-regal.webp": {
+      "batch": "game-icons",
+      "sha256": "70441c9efaef3b540fe043fb8f33265d016c12b7f42a65f595fc4c79f4822352",
+      "bytes": 3010
+    },
+    "game-icons/poe1-required-level.webp": {
+      "batch": "game-icons",
+      "sha256": "6f41b3a5cc86020410d72d287c3fd2bc2a35d5b4dc45a5967b91bcecbbbd9024",
+      "bytes": 1720
+    },
+    "game-icons/poe1-ring.webp": {
+      "batch": "game-icons",
+      "sha256": "bafc331449268e40d665156982a8e7de5a96df3f8d30a8ba4035bad5e041c094",
+      "bytes": 2956
+    },
+    "game-icons/poe1-scarab.webp": {
+      "batch": "game-icons",
+      "sha256": "6056819619dd901a567297854e59ac496b117f11b94b4208f19f45d92e7fd5b5",
+      "bytes": 4548
+    },
+    "game-icons/poe1-searing.webp": {
+      "batch": "game-icons",
+      "sha256": "9f6bfe2dbe5f098ad1286dc3b954549f41489263eccbf3479c38685a38b5393b",
+      "bytes": 3692
+    },
+    "game-icons/poe1-shield.webp": {
+      "batch": "game-icons",
+      "sha256": "5b05b2b394c30f60aad072e766d8a63f18e6baac890c79d896aabbe2e137f78d",
+      "bytes": 2336
+    },
+    "game-icons/poe1-split.webp": {
+      "batch": "game-icons",
+      "sha256": "aa84dd6119b325e3739f5ed6107a8aa770431768a79cd59a9e8b26c481d7f77c",
+      "bytes": 3266
+    },
+    "game-icons/poe1-tangled.webp": {
+      "batch": "game-icons",
+      "sha256": "636ebf47837841745bf499af21eb6fadaba7856c48495411aed3909b22806d05",
+      "bytes": 4476
+    },
+    "game-icons/poe1-vaal.webp": {
+      "batch": "game-icons",
+      "sha256": "cb104db17ddb297c6f5dbb7dee9488514060359c690526a4361e2a2c55aede2e",
+      "bytes": 3538
+    },
+    "game-icons/poe1-veiled-chaos.webp": {
+      "batch": "game-icons",
+      "sha256": "52c8b5b0f0e29e963feaf6a4bac0b7f1e854677a4f0cad1b3de27fc4198cd08c",
+      "bytes": 4168
+    },
+    "game-icons/poe1-weapon.webp": {
+      "batch": "game-icons",
+      "sha256": "2e568466611cf21fb4695a271653d21a09f4ef675818e4731e95c7ca377ba68c",
+      "bytes": 1608
+    },
+    "game-icons/poe1-whetstone.webp": {
+      "batch": "game-icons",
+      "sha256": "ea0fec008f87a2b0105cc449852c5a21e143c27b1e555293ae849c51f3a9c3dc",
+      "bytes": 2410
+    },
+    "game-icons/poe1-wisdom.webp": {
+      "batch": "game-icons",
+      "sha256": "d3578161b656439e92524b4b491e78624b587a7b2c88486ed69f01dc132c71b8",
+      "bytes": 3330
+    },
+    "game-icons/poe2-alchemy.webp": {
+      "batch": "game-icons",
+      "sha256": "8e1bbf83f5eeb2adf7de3f63fd2606c0ab653c5e18d0493e2e4ef9fb65041013",
+      "bytes": 4020
+    },
+    "game-icons/poe2-amulet.webp": {
+      "batch": "game-icons",
+      "sha256": "d6f6f950ee651234a44c89681787d189f125fd5369b92dfb127875868bf08fe9",
+      "bytes": 5174
+    },
+    "game-icons/poe2-armour.webp": {
+      "batch": "game-icons",
+      "sha256": "70c504aa2ddd19bf7bd566781912b75991acc2e86d2675371e79f6a3dbdc2f41",
+      "bytes": 2580
+    },
+    "game-icons/poe2-artificer.webp": {
+      "batch": "game-icons",
+      "sha256": "b7998e78a6294548f602c865c7e5ed5fa74229929b25e099d64cd64cca09b25b",
+      "bytes": 3542
+    },
+    "game-icons/poe2-asc-abyssal-lich.webp": {
+      "batch": "game-icons",
       "sha256": "5fdd17ab891ee95fc9cb6037af49cb32e2d704e398b4b4c3c21b01ab587d394e",
       "bytes": 3068
     },
-    "folder-icons/poe2-asc-acolyte-of-chayula.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-acolyte-of-chayula.webp": {
+      "batch": "game-icons",
       "sha256": "02937f86b1aa0182d15391bf61428aa737b7b725a3d67bb561737c0418fcc166",
       "bytes": 2990
     },
-    "folder-icons/poe2-asc-amazon.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-amazon.webp": {
+      "batch": "game-icons",
       "sha256": "2c3528378cfc8147baae5216c2abb36d3595388e5553134a5737f3a7e476adda",
       "bytes": 4024
     },
-    "folder-icons/poe2-asc-blood-mage.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-blood-mage.webp": {
+      "batch": "game-icons",
       "sha256": "55ca4c30481de2a1a7b2de608cd1ab6ef42a00144bbb81a539566e7565e66e48",
       "bytes": 3672
     },
-    "folder-icons/poe2-asc-chronomancer.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-chronomancer.webp": {
+      "batch": "game-icons",
       "sha256": "e56a89247f03f49669d3b058194af7562db20619b371d766c0a835a5a532a980",
       "bytes": 3408
     },
-    "folder-icons/poe2-asc-deadeye.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-deadeye.webp": {
+      "batch": "game-icons",
       "sha256": "31b0f1ee44e0a47428100fb265a61ad8d3a8161cefecf67895728c8abab0b962",
       "bytes": 4162
     },
-    "folder-icons/poe2-asc-disciple-of-varashta.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-disciple-of-varashta.webp": {
+      "batch": "game-icons",
       "sha256": "5c8f79bef2fdbc6789df5c5105f1b5b3704bae5c7e3efde5c44caa4aeb10d940",
       "bytes": 4042
     },
-    "folder-icons/poe2-asc-gemling-legionnaire.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-gemling-legionnaire.webp": {
+      "batch": "game-icons",
       "sha256": "ed562ff828976b4f13cedf9a799c54b8e7825f240eb498bc3a5b9bcf09887c4b",
       "bytes": 4066
     },
-    "folder-icons/poe2-asc-infernalist.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-infernalist.webp": {
+      "batch": "game-icons",
       "sha256": "920df1ae51f37109dd8e1aa7f1306dcd128ba881cbcff231279e6504a170f819",
       "bytes": 3340
     },
-    "folder-icons/poe2-asc-invoker.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-invoker.webp": {
+      "batch": "game-icons",
       "sha256": "17ff237ef152e1b4b7c435a1f12accff93770177b12c599ce5f2e74a742bc746",
       "bytes": 2774
     },
-    "folder-icons/poe2-asc-lich.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-lich.webp": {
+      "batch": "game-icons",
       "sha256": "b6dd40d4126d938105c2267ca75e763aff92243edab2c1a58aa4ab92b91c00c8",
       "bytes": 3040
     },
-    "folder-icons/poe2-asc-martial-artist.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-martial-artist.webp": {
+      "batch": "game-icons",
       "sha256": "442ec01cb6d6989b9ea9fb8d2809a5df13c868ca35a3d12467a28c9e4a2a6740",
       "bytes": 3378
     },
-    "folder-icons/poe2-asc-oracle.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-oracle.webp": {
+      "batch": "game-icons",
       "sha256": "9965f397211af910cfd0d6b9f237043e325346610f19c3605783f3476fb933ff",
       "bytes": 3646
     },
-    "folder-icons/poe2-asc-pathfinder.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-pathfinder.webp": {
+      "batch": "game-icons",
       "sha256": "badbbead465b353071f354c6b12dbb2e82f1f2343e0fe1b0b233f342463d4946",
       "bytes": 3168
     },
-    "folder-icons/poe2-asc-ritualist.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-ritualist.webp": {
+      "batch": "game-icons",
       "sha256": "3fe4ca7996187065408861c8a1fd2dd7e854fb7c96bf6fd096d33bfc6b918d43",
       "bytes": 3118
     },
-    "folder-icons/poe2-asc-shaman.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-shaman.webp": {
+      "batch": "game-icons",
       "sha256": "1063edb6d576df50e36d243f56ff0726318357fe6ab944e172056c68f86ad056",
       "bytes": 3002
     },
-    "folder-icons/poe2-asc-smith-of-kitava.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-smith-of-kitava.webp": {
+      "batch": "game-icons",
       "sha256": "fcefea0fef61beae196a1b0c0079a70fb6f49d3bcef335025f806abeae7d97d9",
       "bytes": 2952
     },
-    "folder-icons/poe2-asc-spirit-walker.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-spirit-walker.webp": {
+      "batch": "game-icons",
       "sha256": "a128817acf53c40e26eae8ca7226f6e0abdab1ea2bf6586e50441d0b6de0284d",
       "bytes": 4262
     },
-    "folder-icons/poe2-asc-stormweaver.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-stormweaver.webp": {
+      "batch": "game-icons",
       "sha256": "3670e0981da1e9f99cd01d1814db31a57a033553ab8d5a5dcb060021e4bf6df4",
       "bytes": 3598
     },
-    "folder-icons/poe2-asc-tactician.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-tactician.webp": {
+      "batch": "game-icons",
       "sha256": "5b09a29c4a51e7f6669af8b7b833322e3641a9fe2789c96c201a7817fef53471",
       "bytes": 3052
     },
-    "folder-icons/poe2-asc-titan.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-titan.webp": {
+      "batch": "game-icons",
       "sha256": "a4fb6162635e1e5a88b3b487d63d7bb07ce20c094d7beb465e043740fc2ff5a3",
       "bytes": 3644
     },
-    "folder-icons/poe2-asc-warbringer.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-warbringer.webp": {
+      "batch": "game-icons",
       "sha256": "9f6c9f3db609dd5b84b25059e73f8504660f860d2924eb484c13c7bcabf00b94",
       "bytes": 3608
     },
-    "folder-icons/poe2-asc-witchhunter.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-asc-witchhunter.webp": {
+      "batch": "game-icons",
       "sha256": "e7afbb1e1e3b4d22bf0cc3e99ed0962400912b486cf1ab6601947efeea4cae0d",
       "bytes": 3236
     },
-    "folder-icons/poe2-class-druid.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-belt.webp": {
+      "batch": "game-icons",
+      "sha256": "6bb96782d4df0c7066f20083fc90104cfc09ca6969a6075f3447a01a08cb3fcf",
+      "bytes": 2374
+    },
+    "game-icons/poe2-boots.webp": {
+      "batch": "game-icons",
+      "sha256": "cf26385e83609fd1340561c65bd690bc4cd1af223e87ea9b08219d6ba95fe055",
+      "bytes": 2808
+    },
+    "game-icons/poe2-chaos.webp": {
+      "batch": "game-icons",
+      "sha256": "a2c4ffdbfb90d6afb74d814e2420b18ddc5ea2a5d2c4a68598983840773d7449",
+      "bytes": 4362
+    },
+    "game-icons/poe2-class-druid.webp": {
+      "batch": "game-icons",
       "sha256": "fe2effb283a5915e1d942420907ddb54fe7af93d84ddb810383d84939ebd7d30",
       "bytes": 2874
     },
-    "folder-icons/poe2-class-huntress.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-class-huntress.webp": {
+      "batch": "game-icons",
       "sha256": "d672e0248603f4076c9089a5c2ea90ef8e065bba96cae0165d2fd900aa4aa3e3",
       "bytes": 2904
     },
-    "folder-icons/poe2-class-mercenary.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-class-mercenary.webp": {
+      "batch": "game-icons",
       "sha256": "de0cd688dd549f941d32348a31611bd233b5d9d44d748abde8e44c4767f6bfdc",
       "bytes": 2270
     },
-    "folder-icons/poe2-class-monk.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-class-monk.webp": {
+      "batch": "game-icons",
       "sha256": "d7d5fcae592433d7a813826d4e81f4425861461c244ad5fa893b249f8513a55f",
       "bytes": 2036
     },
-    "folder-icons/poe2-class-ranger.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-class-ranger.webp": {
+      "batch": "game-icons",
       "sha256": "775cc66cb0a6b5f63a3fedec6aea62e5158165efbe7222af8bccb5ad2900b301",
       "bytes": 2172
     },
-    "folder-icons/poe2-class-sorceress.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-class-sorceress.webp": {
+      "batch": "game-icons",
       "sha256": "7c1f2a03ab7ba8d6612f65a91c9a18d471f87e79d97dcdf9bf8d98632c26db41",
       "bytes": 2022
     },
-    "folder-icons/poe2-class-warrior.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-class-warrior.webp": {
+      "batch": "game-icons",
       "sha256": "bdef8a08765319f27b58c48fd9ec3e901e6f02ae0751ac208ca6fe142b868260",
       "bytes": 2198
     },
-    "folder-icons/poe2-class-witch.webp": {
-      "batch": "folder-icons",
+    "game-icons/poe2-class-witch.webp": {
+      "batch": "game-icons",
       "sha256": "ce01f79bc344244ac1de7179a1bd0f1d86570a81411f7fa0f47c15670d56fa04",
       "bytes": 1986
+    },
+    "game-icons/poe2-crafted.webp": {
+      "batch": "game-icons",
+      "sha256": "de06e047f495569cefe8543a4a4306cf32bb581a4a4eac3e5d6025214301f6fb",
+      "bytes": 3108
+    },
+    "game-icons/poe2-desecrated.webp": {
+      "batch": "game-icons",
+      "sha256": "aa68abb4cbae793897a0ccfc7a693809bd6d57dd5cc41025ff0cb7d5b0e2a49a",
+      "bytes": 4386
+    },
+    "game-icons/poe2-divine.webp": {
+      "batch": "game-icons",
+      "sha256": "372a2c626ef2c787dddb9a4250a76532de6cf46384a364997bc14e1896e4d80c",
+      "bytes": 3750
+    },
+    "game-icons/poe2-essence.webp": {
+      "batch": "game-icons",
+      "sha256": "978acdb74335a1ae939d296b5ecdf1c271958746484a337f29528017e29bb732",
+      "bytes": 4672
+    },
+    "game-icons/poe2-exalted.webp": {
+      "batch": "game-icons",
+      "sha256": "d6ecee06b58fa04e4b8221dd0a0ebcc8be12a1e6f88d84c6a25b5f5a9f67f208",
+      "bytes": 4264
+    },
+    "game-icons/poe2-foreseeing.webp": {
+      "batch": "game-icons",
+      "sha256": "ae74bf87b2e0b11be8466036ca5e9c19ad506c4880c8f054b224b2da61bd966d",
+      "bytes": 3364
+    },
+    "game-icons/poe2-fracturing.webp": {
+      "batch": "game-icons",
+      "sha256": "114aaea1585b1b56238964bd57c1d45ea6b7c717a3193085e863e578fce082c4",
+      "bytes": 3746
+    },
+    "game-icons/poe2-gcp.webp": {
+      "batch": "game-icons",
+      "sha256": "87df1a07859aea1d9447cbfb1b2b7b79e76f13978fa85ef1628c4d2e5a3147b2",
+      "bytes": 3542
+    },
+    "game-icons/poe2-gem.webp": {
+      "batch": "game-icons",
+      "sha256": "8fd718136e26bb85aff1bc7bbe2dc5ac219d8781aeb9d68aba474bfdbb4bf8fa",
+      "bytes": 4724
+    },
+    "game-icons/poe2-gloves.webp": {
+      "batch": "game-icons",
+      "sha256": "13b9964a88f8a30684b0b8ee22575f87dff01577e498ced799ca5a9848953a00",
+      "bytes": 3742
+    },
+    "game-icons/poe2-helmet.webp": {
+      "batch": "game-icons",
+      "sha256": "a6d92fa8fd89935b963b08bbbd7befc7e3f9ae83bedb7a5ab6504c5ae96ff39a",
+      "bytes": 2866
+    },
+    "game-icons/poe2-jewel.webp": {
+      "batch": "game-icons",
+      "sha256": "6d8a478f7917c27bec7faf73b8991d494262fd304c36c0b84bcd51a84f1409d8",
+      "bytes": 3932
+    },
+    "game-icons/poe2-jeweller.webp": {
+      "batch": "game-icons",
+      "sha256": "2164d83d579ba68c72624b2fed73f49cecb53a2da4a08504af8c31e35329b407",
+      "bytes": 4078
+    },
+    "game-icons/poe2-mirror.webp": {
+      "batch": "game-icons",
+      "sha256": "33b36cfb56dc3f5c1b0b9c1a3409a07bed7498364163113583b6b48882e2b3f5",
+      "bytes": 3974
+    },
+    "game-icons/poe2-rarity.webp": {
+      "batch": "game-icons",
+      "sha256": "f36f61826b2e29cdf529667841a4c784e4d4a7faef67e729b1c9905031506ca0",
+      "bytes": 3808
+    },
+    "game-icons/poe2-regal.webp": {
+      "batch": "game-icons",
+      "sha256": "0474a8f51c570481a2a5c962c959b15bdbc722de12ca1b4dcf844c9ee2976d5c",
+      "bytes": 4404
+    },
+    "game-icons/poe2-required-level.webp": {
+      "batch": "game-icons",
+      "sha256": "a6e2a524bb25e163f394b96306412ef8bf80a4b76a31569d8573263f066ab031",
+      "bytes": 1898
+    },
+    "game-icons/poe2-ring.webp": {
+      "batch": "game-icons",
+      "sha256": "9622584a49cb64600f702c67ad82f59d13a379cf7fd5bd32f5c98bcded091e40",
+      "bytes": 4320
+    },
+    "game-icons/poe2-sanctified.webp": {
+      "batch": "game-icons",
+      "sha256": "5b85ccb95416c12fa4c407a22652bdd9c854f4fcff4843194c62cfb1084c5efa",
+      "bytes": 3374
+    },
+    "game-icons/poe2-shield.webp": {
+      "batch": "game-icons",
+      "sha256": "ea23ad12cd2497c0ee1510fa2ae04c5ba6575ae627e319d11b0dd3309c113a45",
+      "bytes": 1994
+    },
+    "game-icons/poe2-spirit.webp": {
+      "batch": "game-icons",
+      "sha256": "1df2931a5ee545fb78d2166760771f8887d14ce760dd02c046ee56f86e4842a1",
+      "bytes": 4472
+    },
+    "game-icons/poe2-unrevealed.webp": {
+      "batch": "game-icons",
+      "sha256": "e0c990cd6f47f7e900d695cbd441cbd064d709d4af2e6dffcf1265c78734dc7b",
+      "bytes": 5790
+    },
+    "game-icons/poe2-vaal.webp": {
+      "batch": "game-icons",
+      "sha256": "5a318e9b162abe23d67a5417bb82982682fee6cd6e37c4d40259a4fff43b971a",
+      "bytes": 4372
+    },
+    "game-icons/poe2-waystone.webp": {
+      "batch": "game-icons",
+      "sha256": "481ee40448bd8fb8e458cd17152fe4166a85443698f610d4e0cd70e217f99b48",
+      "bytes": 4344
+    },
+    "game-icons/poe2-weapon.webp": {
+      "batch": "game-icons",
+      "sha256": "057b31a4b6b22ff09059a98c86e4e5366ddd0febd9bbac608fc6843898ebb9ba",
+      "bytes": 1852
+    },
+    "game-icons/poe2-whetstone.webp": {
+      "batch": "game-icons",
+      "sha256": "e63e7324941567de9b8df3d41c803ad5c6e82a9e330f3fd88dd822104f26e7d4",
+      "bytes": 3674
+    },
+    "game-icons/poe2-wisdom.webp": {
+      "batch": "game-icons",
+      "sha256": "b1b75fa60a143a9c0b41b6ca30473f85603b859699617320991bd877f3598303",
+      "bytes": 4094
     },
     "locales/pinyin.json": {
       "batch": "market",
@@ -780,8 +829,8 @@
     },
     "locales/zh-CN/trade-ui.json": {
       "batch": "market",
-      "sha256": "bb7e7e5d5618467eb927393a1be5bd015ad89e4ed1f2a10d98e47a5f4debbda3",
-      "bytes": 74564,
+      "sha256": "91f19ead4c2d96c74eb9473865d37f7603993e1c330b0fb0b34e32703693c26b",
+      "bytes": 74420,
       "schema": 1
     },
     "locales/zh-TW/trade-ui.json": {
@@ -876,8 +925,8 @@
     },
     "poe1/locales/en/trade-stats.json": {
       "batch": "market",
-      "sha256": "3c551d512b9c00310701fe0b077ce778124670460c537025639d22549b6a399e",
-      "bytes": 1550964,
+      "sha256": "3b2d175bcbcfcbd56908b83452310542e50d1272e78728caeebe211728332162",
+      "bytes": 1551028,
       "schema": 1
     },
     "poe1/locales/es/items.json": {
@@ -1106,8 +1155,8 @@
     },
     "poe1/locales/zh-CN/trade-stats.json": {
       "batch": "market",
-      "sha256": "0c4d83eff1f88cedc4d32e5a14ae0c196cb21e078ed139040e2bebe9755581bd",
-      "bytes": 1455011,
+      "sha256": "5b1ddaba53253e6e5cbf3c4d3d59875bdc85e381acae752557025a474b7a650b",
+      "bytes": 1455070,
       "schema": 1
     },
     "poe1/locales/zh-TW/items.json": {
@@ -1182,8 +1231,8 @@
     },
     "poe1/locales/zh-TW/trade-stats.json": {
       "batch": "market",
-      "sha256": "dccfadc3999c9693579faa349fc76fd316996f861e5b4f84da963b68f2c4683c",
-      "bytes": 1408192,
+      "sha256": "59a0da906e474b433513ae5ac6a7049d4a7e07c9fd8b0d4868bd1a023f7b8558",
+      "bytes": 1408248,
       "schema": 1
     },
     "poe1/mercenary.json": {
