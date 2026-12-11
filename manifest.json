@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-11T03:52:37.184Z",
-  "sourceCommit": "58efff65de1c760c64968e72deaa76b00cb6987a",
+  "generatedAt": "2026-12-11T06:25:36.274Z",
+  "sourceCommit": "9d520eb73cbe92a5bf1f525683afabf47bc816d5",
   "games": {
     "poe1": {
       "patchVersion": "3.30.0.6"
@@ -12,34 +12,43 @@
   },
   "batches": {
     "poe2/game": {
-      "builtAt": "2026-12-11T03:50:24.278Z",
+      "builtAt": "2026-12-11T06:23:26.751Z",
       "patch": "0.5.5.10",
       "schemaVersion": 1
     },
     "poe1/game": {
-      "builtAt": "2026-12-11T03:50:51.135Z",
+      "builtAt": "2026-12-11T06:23:53.568Z",
       "patch": "3.30.0.6",
       "schemaVersion": 1
     },
     "poe1/mercenary": {
-      "builtAt": "2026-12-11T03:50:52.343Z",
+      "builtAt": "2026-12-11T06:23:54.536Z",
       "patch": "3.30.0.6",
       "schemaVersion": 1
     },
     "poe1/trade-filters": {
-      "builtAt": "2026-12-11T03:52:06.738Z",
+      "builtAt": "2026-12-11T06:25:09.702Z",
+      "staleLocales": [
+        "zh-CN"
+      ],
       "schemaVersion": 1
     },
     "poe2/trade-filters": {
-      "builtAt": "2026-12-11T03:52:06.738Z",
+      "builtAt": "2026-12-11T06:25:09.703Z",
+      "staleLocales": [
+        "zh-CN"
+      ],
       "schemaVersion": 1
     },
     "market": {
-      "builtAt": "2026-12-11T03:52:34.498Z",
+      "builtAt": "2026-12-11T06:25:33.081Z",
+      "staleLocales": [
+        "zh-CN"
+      ],
       "schemaVersion": 1
     },
     "game-icons": {
-      "builtAt": "2026-12-11T03:51:04.190Z",
+      "builtAt": "2026-12-11T06:24:09.360Z",
       "patch": "3.30.0.6+0.5.5.10",
       "schemaVersion": 1
     }
@@ -823,8 +832,8 @@
     },
     "locales/pinyin.json": {
       "batch": "market",
-      "sha256": "86da56b064b4348c39b70c0ff9eddbe34172d0c17629271ef60f017d33b1a9c1",
-      "bytes": 55904,
+      "sha256": "6fc0982ede7006a31d242735e560d6e28b476b97f23991f05dc8e94a3a5c5152",
+      "bytes": 55451,
       "schema": 1
     },
     "locales/zh-CN/trade-ui.json": {
@@ -1452,8 +1461,8 @@
     },
     "poe2/locales/zh-CN/items.json": {
       "batch": "poe2/game",
-      "sha256": "c0314ab0c13e741778de9914773d1c6780c7fd1b00b136ac88b3dbc5dbe00cf1",
-      "bytes": 88918
+      "sha256": "279f70811866971362897febb7b6e5776c3b5cfcf1057477443fac637a5f551b",
+      "bytes": 93798
     },
     "poe2/locales/zh-CN/mod-lines.json": {
       "batch": "poe2/game",
