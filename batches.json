@@ -1,30 +1,30 @@
 {
   "poe2/game": {
-    "builtAt": "2026-12-12T02:17:27.203Z",
+    "builtAt": "2026-12-12T02:37:08.537Z",
     "patch": "1.0.0.2.4"
   },
   "poe1/game": {
-    "builtAt": "2026-12-12T02:17:54.125Z",
+    "builtAt": "2026-12-12T02:37:28.586Z",
     "patch": "3.30.0.9"
   },
   "poe1/mercenary": {
-    "builtAt": "2026-12-12T02:17:55.253Z",
+    "builtAt": "2026-12-12T02:37:29.498Z",
     "patch": "3.30.0.9"
   },
   "poe1/trade-filters": {
-    "builtAt": "2026-12-12T02:19:10.877Z",
+    "builtAt": "2026-12-12T02:38:40.509Z",
     "staleLocales": [
       "zh-CN"
     ]
   },
   "poe2/trade-filters": {
-    "builtAt": "2026-12-12T02:19:10.877Z",
+    "builtAt": "2026-12-12T02:38:40.509Z",
     "staleLocales": [
       "zh-CN"
     ]
   },
   "market": {
-    "builtAt": "2026-12-12T02:19:38.595Z",
+    "builtAt": "2026-12-12T02:39:03.037Z",
     "staleLocales": [
       "zh-CN"
     ]
@@ -38,7 +38,7 @@
     "patch": "3.30.0.6+0.5.5.10"
   },
   "game-icons": {
-    "builtAt": "2026-12-12T02:18:08.104Z",
+    "builtAt": "2026-12-12T02:37:40.619Z",
     "patch": "3.30.0.9+1.0.0.2.4"
   }
 }
