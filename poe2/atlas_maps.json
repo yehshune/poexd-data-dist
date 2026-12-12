@@ -2064,7 +2064,7 @@
       {
         "id": "SirenBoss",
         "name": "死亡之謠．黛莫拉",
-        "name_en": "Diamora, Song of Death"
+        "name_en": "Diamora, the Song of Death"
       }
     ]
   },
@@ -2276,9 +2276,9 @@
     },
     "bosses": [
       {
-        "id": "SaltGolemBossMAP",
-        "name": "燼裔．沃克哈爾",
-        "name_en": "Volkhar, the Emberborn"
+        "id": "MudBurrowerHeadBossMAP_",
+        "name": "移動大地．戈里安",
+        "name_en": "Gorian, the Moving Earth"
       }
     ]
   },
@@ -3177,6 +3177,1068 @@
     },
     "content": [
       170
+    ]
+  },
+  "Conquerors_Village_Defence_Endgame": {
+    "name": "Vulnerable Colony",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Vulnerable Colony",
+      "traditional chinese": "受威脅的聚落"
+    }
+  },
+  "Conquerors_Village_Offense_Endgame": {
+    "name": "Defiled Village",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Defiled Village",
+      "traditional chinese": "腐化村莊"
+    }
+  },
+  "Conquerors_NobleCemetery_Endgame": {
+    "name": "Noble Necropolis",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Noble Necropolis",
+      "traditional chinese": "貴族墓城"
+    },
+    "bosses": [
+      {
+        "id": "SentinelMaceConquerorsBossEndGame",
+        "name": "黃昏使者．斯泰諾",
+        "name_en": "Sigbert of the Sullied Oath"
+      },
+      {
+        "id": "SentinelUnarmedConquerorsBossEndGame",
+        "name": "黎明呼喚者．崔維安",
+        "name_en": "Godwin of the Shattered Creed"
+      }
+    ]
+  },
+  "Conquerors_Prison_Endgame": {
+    "name": "Fortified Penitentiary",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Fortified Penitentiary",
+      "traditional chinese": "設防監獄"
+    },
+    "bosses": [
+      {
+        "id": "FrozenOneConquerorsBossEndGame",
+        "name": "邪惡典獄長．莫里卡",
+        "name_en": "Oswin, the Dread Warden"
+      }
+    ]
+  },
+  "Conquerors_ForestCamp_Endgame": {
+    "name": "Hostage Encampment",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Hostage Encampment",
+      "traditional chinese": "人質營地"
+    }
+  },
+  "Conquerors_Caravan_Endgame": {
+    "name": "Outlaw Convoy",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Outlaw Convoy",
+      "traditional chinese": "亡命商隊"
+    }
+  },
+  "Conquerors_WaterTemple_Endgame": {
+    "name": "Desert Forum",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Desert Forum",
+      "traditional chinese": "沙漠廣場"
+    }
+  },
+  "Conquerors_FaridunQimah_Endgame": {
+    "name": "Dried Cistern",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Dried Cistern",
+      "traditional chinese": "乾涸蓄水池"
+    },
+    "bosses": [
+      {
+        "id": "FaridunOlrothConquerorsBossEndGame",
+        "name": "法里登王子．亞茲馬迪",
+        "name_en": "Meslar, the Time Sworn"
+      }
+    ]
+  },
+  "Conquerors_SerpentClan_Endgame": {
+    "name": "Serpent Territory",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Serpent Territory",
+      "traditional chinese": "蛇人領地"
+    },
+    "bosses": [
+      {
+        "id": "CaptainSandstormConquerorsBossEndGame",
+        "name": "眼鏡蛇領主．艾爾札拉",
+        "name_en": "Ihemod, the Rattling King"
+      }
+    ]
+  },
+  "Conquerors_FaridunGates_Endgame": {
+    "name": "Impenetrable Fortress",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Impenetrable Fortress",
+      "traditional chinese": "不破要塞"
+    },
+    "bosses": [
+      {
+        "id": "FireBeastConquerorsBossEndGame",
+        "name": "墮炎．沃納斯",
+        "name_en": "Ryaldon, the Flaming Tyrant"
+      }
+    ]
+  },
+  "Conquerors_Carver_Endgame": {
+    "name": "Merciless Tribe",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Merciless Tribe",
+      "traditional chinese": "無情部落"
+    },
+    "bosses": [
+      {
+        "id": "BloodPriestessConquerorsBossEndGame",
+        "name": "飲血者．伊希利茲",
+        "name_en": "Amatili, the Blood Boiler"
+      },
+      {
+        "id": "BloodPriestConquerorsBossEndGame",
+        "name": "撕肉者．吉克塔茲",
+        "name_en": "Apokito, the Skin Flayer"
+      }
+    ]
+  },
+  "Conquerors_Ziggurat_Endgame": {
+    "name": "Barren Marsh",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Barren Marsh",
+      "traditional chinese": "荒蕪沼澤"
+    }
+  },
+  "Conquerors_Picts_Ritual_Endgame": {
+    "name": "Ominous Altar",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Ominous Altar",
+      "traditional chinese": "不祥祭壇"
+    },
+    "bosses": [
+      {
+        "id": "IcyOwlConquerorsBossEndGame",
+        "name": "凍結之爪．拉卡爾",
+        "name_en": "Crizar, the Glacial Screech"
+      }
+    ]
+  },
+  "Conquerors_Picts_Village_Endgame": {
+    "name": "Commune of the Lost",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Commune of the Lost",
+      "traditional chinese": "迷失者聚落"
+    },
+    "bosses": [
+      {
+        "id": "ViperNapuatziConquerorsBossEndGame",
+        "name": "迷失長矛．萊塔拉",
+        "name_en": "Vasya, the Mistbound"
+      }
+    ]
+  },
+  "Conquerors_GoblinCamp_Endgame": {
+    "name": "Raucous Menagerie",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Raucous Menagerie",
+      "traditional chinese": "喧鬧獸園"
+    },
+    "bosses": [
+      {
+        "id": "ShakariConquerorsBossEndGame",
+        "name": "沙地潛獵者．吉爾加基爾",
+        "name_en": "Karash, The Dune Dweller"
+      }
+    ]
+  },
+  "Conquerors_LostMen_Ritual_Endgame": {
+    "name": "Necromancer's Gathering",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Necromancer's Gathering",
+      "traditional chinese": "死靈法師集會"
+    },
+    "bosses": [
+      {
+        "id": "BoneCultist_NecromancerConquerorsBossEndGame",
+        "name": "骨術師．泰克．博．古格",
+        "name_en": "Rek Tak Por, the Vile Tongued"
+      }
+    ]
+  },
+  "Conquerors_Karui_Offence_Endgame": {
+    "name": "Frenzied Village",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Frenzied Village",
+      "traditional chinese": "狂亂村莊"
+    }
+  },
+  "Conquerors_Karui_Defence_Endgame": {
+    "name": "Coastal Warcamp",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Coastal Warcamp",
+      "traditional chinese": "沿海戰營"
+    }
+  },
+  "Conquerors_EstateSiege_Endgame": {
+    "name": "Guarded Manse",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Guarded Manse",
+      "traditional chinese": "駐防莊園"
+    }
+  },
+  "Conquerors_Docks_Endgame": {
+    "name": "Neglected Lighthouse",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Neglected Lighthouse",
+      "traditional chinese": "荒廢燈塔"
+    },
+    "bosses": [
+      {
+        "id": "PrisonerConquerorsBossEndGame",
+        "name": "不屈者．普魯維斯",
+        "name_en": "Avalius, the Faithless"
+      }
+    ]
+  },
+  "Conquerors_QuarryCamp_Endgame": {
+    "name": "Treacherous Dig Site",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Treacherous Dig Site",
+      "traditional chinese": "險惡挖掘場"
+    },
+    "bosses": [
+      {
+        "id": "GuillotineExecutionerConquerorsBoss_EndGame",
+        "name": "恐懼行刑官．瓦倫",
+        "name_en": "Bodom, the Scorned Axe"
+      }
+    ]
+  },
+  "Conquerors_Temples_Endgame": {
+    "name": "Gemling Sanctum",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Gemling Sanctum",
+      "traditional chinese": "古靈聖域"
+    },
+    "bosses": [
+      {
+        "id": "BitterGuyBossConquerorsBoss_EndGame",
+        "name": "破裂者．凱羅斯",
+        "name_en": "Paron, the Suffering"
+      }
+    ]
+  },
+  "Conquerors_Castle_Ezomyte": {
+    "name": "Rathmire Castle",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Rathmire Castle",
+      "traditional chinese": "拉斯米爾城堡"
+    },
+    "bosses": [
+      {
+        "id": "CountessDreamBossConquerors",
+        "name": "拉斯米爾軍閥．埃爾德拉",
+        "name_en": "Eldra, Warlord of Rathmire"
+      }
+    ],
+    "content": [
+      206
+    ]
+  },
+  "Conquerors_Castle_Maraketh": {
+    "name": "Lazarin Castle",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Lazarin Castle",
+      "traditional chinese": "拉薩林城堡"
+    },
+    "bosses": [
+      {
+        "id": "AsalaDreamBossConquerors",
+        "name": "拉薩林軍閥．里斯瓦",
+        "name_en": "Rithva, Warlord of Lazarin"
+      }
+    ],
+    "content": [
+      207
+    ]
+  },
+  "Conquerors_Castle_Karui": {
+    "name": "Morukoa Castle",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Morukoa Castle",
+      "traditional chinese": "莫魯克亞城堡"
+    },
+    "bosses": [
+      {
+        "id": "TavakaiDreamBossConquerors",
+        "name": "莫魯克亞軍閥．勞科托",
+        "name_en": "Laukoto, Warlord of Morukoa"
+      }
+    ],
+    "content": [
+      208
+    ]
+  },
+  "Conquerors_Castle_Vampire": {
+    "name": "Frozen Lake",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Frozen Lake",
+      "traditional chinese": "冰封湖域"
+    }
+  },
+  "Conquerors_Castle_Unclaimed": {
+    "name": "The Last Bastion",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "The Last Bastion",
+      "traditional chinese": "最後堡壘"
+    },
+    "bosses": [
+      {
+        "id": "SwollenMillerBoss",
+        "name": "浮腫米勒",
+        "name_en": "The Bloated Miller"
+      }
+    ]
+  },
+  "Conquerors_Endgame_Recruit": {
+    "name": "Recruitment Outpost",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Recruitment Outpost",
+      "traditional chinese": "招募前哨"
+    }
+  },
+  "Conquerors_Castle_Vampire_Arena": {
+    "name": "The Sanguar Sanctuary",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "The Sanguar Sanctuary",
+      "traditional chinese": "鮮血聖所"
+    },
+    "bosses": [
+      {
+        "id": "VampireQueenConquerorsBoss",
+        "name": "塞拉斯之主．瑟薇拉",
+        "name_en": "Sevira, Sovereign of Silas"
+      }
+    ]
+  },
+  "MapUniqueMerchant05": {
+    "name": "Guidance on the Peaks",
+    "group": "map",
+    "IsUniqueMapArea": true,
+    "IsHideout": false,
+    "tags": [
+      "unique"
+    ],
+    "translates": {
+      "english": "Guidance on the Peaks",
+      "traditional chinese": "山巔指引"
+    },
+    "content": [
+      172
+    ]
+  },
+  "MapUniqueMerchant06": {
+    "name": "Hushed Sanctuary",
+    "group": "map",
+    "IsUniqueMapArea": true,
+    "IsHideout": false,
+    "tags": [
+      "unique"
+    ],
+    "translates": {
+      "english": "Hushed Sanctuary",
+      "traditional chinese": "靜謐聖所"
+    },
+    "content": [
+      172
+    ]
+  },
+  "MapHideoutEstate_Claimable": {
+    "name": "Estate Hideout",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": true,
+    "tags": [
+      "hideout"
+    ],
+    "translates": {
+      "english": "Estate Hideout",
+      "traditional chinese": "藏身處：莊園"
+    },
+    "content": [
+      174
+    ]
+  },
+  "MapTrail": {
+    "name": "Trail",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Trail",
+      "traditional chinese": "小徑"
+    },
+    "bosses": [
+      {
+        "id": "YamaBossMAP_",
+        "name": "白之亞瑪",
+        "name_en": "Yama The White"
+      }
+    ]
+  },
+  "MapBirdColony": {
+    "name": "Colony",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Colony",
+      "traditional chinese": "群鳥聚落"
+    },
+    "bosses": [
+      {
+        "id": "MutantBird2Map",
+        "name": "羽毛瘟疫．切札",
+        "name_en": "Chetza, the Feathered Plague"
+      }
+    ]
+  },
+  "MapAshlands": {
+    "name": "Ashlands",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Ashlands",
+      "traditional chinese": "灰燼之地"
+    },
+    "bosses": [
+      {
+        "id": "QueenofFilfthBoss_",
+        "name": "污垢女王",
+        "name_en": "The Queen of Filth"
+      }
+    ]
+  },
+  "MapSeptic": {
+    "name": "Epitaph",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Epitaph",
+      "traditional chinese": "腐敗之地"
+    },
+    "bosses": [
+      {
+        "id": "WifeMonsterMap_",
+        "name": "恐懼之伴．賽菲菈",
+        "name_en": "Saphira, The Dread Consort"
+      }
+    ]
+  },
+  "MapCrossing": {
+    "name": "Crossing",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Crossing",
+      "traditional chinese": "渡口"
+    },
+    "bosses": [
+      {
+        "id": "FallenGodMinibossMAP_",
+        "name": "Remius, Auria's Chosen Son",
+        "name_en": "Remius, Auria's Chosen Son"
+      }
+    ]
+  },
+  "MapChateau": {
+    "name": "Chateau",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Chateau",
+      "traditional chinese": "莊園城堡"
+    }
+  },
+  "MapUrbanPark": {
+    "name": "Urban Park",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Urban Park",
+      "traditional chinese": "城市公園"
+    },
+    "bosses": [
+      {
+        "id": "FountainStatueBossMAP_",
+        "name": "The Heinous Violation",
+        "name_en": "The Heinous Violation"
+      }
+    ]
+  },
+  "MapCatacombs": {
+    "name": "Catacombs",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Catacombs",
+      "traditional chinese": "陵墓"
+    },
+    "bosses": [
+      {
+        "id": "PrimordialBlightedCoreMAP_",
+        "name": "Core of the Blight",
+        "name_en": "Core of the Blight"
+      }
+    ]
+  },
+  "MapCloister": {
+    "name": "Hidden Grotto",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Hidden Grotto",
+      "traditional chinese": "修道院"
+    },
+    "bosses": [
+      {
+        "id": "GiantSkeletonSnakeBossMap",
+        "name": "骨之暴君．札瓦里",
+        "name_en": "Zar Wali, the Bone Tyrant"
+      }
+    ]
+  },
+  "MapAsylum": {
+    "name": "Asylum",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Asylum",
+      "traditional chinese": "療養院"
+    },
+    "bosses": [
+      {
+        "id": "MidwifeBossMAP_",
+        "name": "貧民保姆．愛爾薩",
+        "name_en": "Margot, the Castrator"
+      }
+    ]
+  },
+  "MapCabaret": {
+    "name": "Seepage",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Seepage",
+      "traditional chinese": "歌舞廳"
+    },
+    "bosses": [
+      {
+        "id": "FungusBehemothMap",
+        "name": "真菌巨靈",
+        "name_en": "The Fungus Behemoth"
+      }
+    ]
+  },
+  "MapDivineHeights": {
+    "name": "Divine Heights",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Divine Heights",
+      "traditional chinese": "神聖高地"
+    },
+    "bosses": [
+      {
+        "id": "EssiePaulius_PauliusMAP_",
+        "name": "Mortin, the Sworn Guardian",
+        "name_en": "Mortin, the Sworn Guardian"
+      }
+    ]
+  },
+  "MapMarooned": {
+    "name": "Marooned",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Marooned",
+      "traditional chinese": "孤絕之地"
+    },
+    "bosses": [
+      {
+        "id": "CaptainSandstormMAP_",
+        "name": "覆鱗者．澤拉斯",
+        "name_en": "Serath, the Scaled One"
+      }
+    ]
+  },
+  "MapKingdomsEdge": {
+    "name": "Kingdom's Edge",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Kingdom's Edge",
+      "traditional chinese": "王國之緣"
+    },
+    "bosses": [
+      {
+        "id": "HarbourGuardBossMAP_",
+        "name": "監守中士．奧迪格",
+        "name_en": "Raynor, the Subjugator"
+      }
+    ]
+  },
+  "MapDocks": {
+    "name": "Docks",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Docks",
+      "traditional chinese": "海港"
+    },
+    "bosses": [
+      {
+        "id": "TwilightOrderTenderizerMAP_",
+        "name": "救世者之槌．馬格努斯",
+        "name_en": "Ultor, Reckoning's Hammer"
+      }
+    ]
+  },
+  "MapDomes": {
+    "name": "Domes",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Domes",
+      "traditional chinese": "圓頂群"
+    },
+    "bosses": [
+      {
+        "id": "CyclopsBoss_MAP",
+        "name": "特拉特斯獨眼巨人．薩克斯",
+        "name_en": "Trividon, the One-Eyed"
+      }
+    ]
+  },
+  "MapArchives": {
+    "name": "Archives",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Archives",
+      "traditional chinese": "檔案庫"
+    },
+    "bosses": [
+      {
+        "id": "TwilightOrderHighPriestBossMAP_",
+        "name": "Acheron, Priest of the Damned",
+        "name_en": "Acheron, Priest of the Damned"
+      }
+    ]
+  },
+  "MapCircuit": {
+    "name": "Circuit",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Circuit",
+      "traditional chinese": "環道"
+    },
+    "bosses": [
+      {
+        "id": "GemlingBossMAP_",
+        "name": "覆殼惡魔．特里托",
+        "name_en": "Netor, the Gem-Crusted"
+      }
+    ]
+  },
+  "Conquerors_Castle_EzomytePvP": {
+    "name": "Ezomyte Castle",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Ezomyte Castle",
+      "traditional chinese": "艾茲麥城堡"
+    },
+    "content": [
+      206
+    ]
+  },
+  "Conquerors_Castle_MarakethPvP": {
+    "name": "Maraketh Castle",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Maraketh Castle",
+      "traditional chinese": "馬拉克斯城堡"
+    },
+    "content": [
+      207
+    ]
+  },
+  "Conquerors_Castle_KaruiPvP": {
+    "name": "Karui Castle",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Karui Castle",
+      "traditional chinese": "卡魯城堡"
+    },
+    "content": [
+      208
+    ]
+  },
+  "Conquerors_Village_Offense_Endgame_Story": {
+    "name": "Besieged Village",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Besieged Village",
+      "traditional chinese": "被圍困的村莊"
+    }
+  },
+  "MapSuburb": {
+    "name": "Suburb",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Suburb",
+      "traditional chinese": "郊區"
+    },
+    "bosses": [
+      {
+        "id": "GemlingBossMAP_",
+        "name": "覆殼惡魔．特里托",
+        "name_en": "Netor, the Gem-Crusted"
+      }
+    ]
+  },
+  "MapAmphitheatre": {
+    "name": "Amphitheatre",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Amphitheatre",
+      "traditional chinese": "劇場"
+    },
+    "bosses": [
+      {
+        "id": "GuillotineExecutionerMap",
+        "name": "死亡化身",
+        "name_en": "Incarnation of Death"
+      }
+    ]
+  },
+  "MapGhetto": {
+    "name": "Blooming Field",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Blooming Field",
+      "traditional chinese": "赤貧居所"
+    },
+    "bosses": [
+      {
+        "id": "CrowBellBossMap_",
+        "name": "黑鴉",
+        "name_en": "The Black Crow"
+      }
+    ]
+  },
+  "MapPlaza": {
+    "name": "Decay",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Decay",
+      "traditional chinese": "廣場"
+    },
+    "bosses": [
+      {
+        "id": "FungusBehemothMap",
+        "name": "真菌巨靈",
+        "name_en": "The Fungus Behemoth"
+      }
+    ]
+  },
+  "MapMausoleum": {
+    "name": "Steaming Springs",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Steaming Springs",
+      "traditional chinese": "地窖迴廊"
+    },
+    "bosses": [
+      {
+        "id": "SerpentClanCasterBossMap",
+        "name": "巨蛇女王．瑪娜莎",
+        "name_en": "Manassa, the Serpent Queen"
+      }
+    ]
+  },
+  "MapDomicile": {
+    "name": "Bastille",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Bastille",
+      "traditional chinese": "居所"
+    },
+    "bosses": [
+      {
+        "id": "FrozenOneBossMAP_",
+        "name": "霜禍．維納",
+        "name_en": "Veynar, the Frostbane"
+      }
+    ]
+  },
+  "MapWharf": {
+    "name": "Port",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Port",
+      "traditional chinese": "碼頭"
+    },
+    "bosses": [
+      {
+        "id": "CaptainRothBossMAP",
+        "name": "深海領主．瑪爾戈",
+        "name_en": "Malgor, the Nautilord"
+      }
+    ]
+  },
+  "MapMezzanine": {
+    "name": "Decay",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Decay",
+      "traditional chinese": "樓中樓"
+    },
+    "bosses": [
+      {
+        "id": "FungusBehemothMap",
+        "name": "真菌巨靈",
+        "name_en": "The Fungus Behemoth"
+      }
+    ]
+  },
+  "MapAcademy": {
+    "name": "Academy",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Academy",
+      "traditional chinese": "惡靈學院"
+    },
+    "bosses": [
+      {
+        "id": "EssiePaulius_PauliusMAP_",
+        "name": "Mortin, the Sworn Guardian",
+        "name_en": "Mortin, the Sworn Guardian"
+      }
+    ]
+  },
+  "MapOverlook": {
+    "name": "Overlook",
+    "group": "map",
+    "IsUniqueMapArea": false,
+    "IsHideout": false,
+    "tags": [],
+    "translates": {
+      "english": "Overlook",
+      "traditional chinese": "眺望台"
+    },
+    "bosses": [
+      {
+        "id": "TwilightOrderTenderizerMAP_",
+        "name": "救世者之槌．馬格努斯",
+        "name_en": "Ultor, Reckoning's Hammer"
+      }
     ]
   }
 }

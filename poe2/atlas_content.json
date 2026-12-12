@@ -10,7 +10,7 @@
       }
     },
     "tokens": [
-      19546
+      19258
     ]
   },
   "101": {
@@ -24,8 +24,8 @@
       }
     },
     "tokens": [
-      24062,
-      26743
+      23838,
+      26616
     ]
   },
   "102": {
@@ -39,7 +39,7 @@
       }
     },
     "tokens": [
-      13329
+      13092
     ]
   },
   "103": {
@@ -53,8 +53,8 @@
       }
     },
     "tokens": [
-      11648,
-      26739
+      11428,
+      26612
     ]
   },
   "104": {
@@ -68,8 +68,8 @@
       }
     },
     "tokens": [
-      13166,
-      26741
+      12932,
+      26614
     ]
   },
   "105": {
@@ -83,7 +83,7 @@
       }
     },
     "tokens": [
-      24063
+      23839
     ]
   },
   "106": {
@@ -97,7 +97,7 @@
       }
     },
     "tokens": [
-      22830
+      22583
     ]
   },
   "107": {
@@ -111,8 +111,8 @@
       }
     },
     "tokens": [
-      7235,
-      26742
+      7152,
+      26615
     ]
   },
   "108": {
@@ -126,8 +126,8 @@
       }
     },
     "tokens": [
-      6247,
-      26740
+      6169,
+      26613
     ]
   },
   "109": {
@@ -141,7 +141,7 @@
       }
     },
     "tokens": [
-      14943
+      14698
     ]
   },
   "110": {
@@ -177,7 +177,7 @@
       }
     },
     "tokens": [
-      25829
+      25669
     ]
   },
   "113": {
@@ -191,7 +191,7 @@
       }
     },
     "tokens": [
-      2402
+      2381
     ]
   },
   "114": {
@@ -205,7 +205,7 @@
       }
     },
     "tokens": [
-      25830
+      25670
     ]
   },
   "115": {
@@ -219,7 +219,7 @@
       }
     },
     "tokens": [
-      12816
+      12583
     ]
   },
   "116": {
@@ -233,7 +233,7 @@
       }
     },
     "tokens": [
-      25347
+      25174
     ]
   },
   "117": {
@@ -243,11 +243,11 @@
     "translates": {
       "traditional chinese": {
         "name": "自然神殿",
-        "desc": "含有2座額外神殿\n神殿會於啟動時釋放一個阿茲莫里魂靈"
+        "desc": "含有額外2座會在啟動時釋放一個阿茲莫里魂靈的神殿"
       }
     },
     "tokens": [
-      25161
+      24981
     ]
   },
   "118": {
@@ -261,13 +261,13 @@
       }
     },
     "tokens": [
-      15820
+      15575
     ]
   },
   "119": {
     "name": "Indomitable Essence",
     "icon": "EssenceNotable2",
-    "desc": "Contains 3 additional Essence\nEssences transfer to a random Unique Monster on death",
+    "desc": "Contains 3 additional Essence Packs\nEssences transfer to a random Unique Monster on death",
     "translates": {
       "traditional chinese": {
         "name": "不屈精髓",
@@ -275,7 +275,7 @@
       }
     },
     "tokens": [
-      25426
+      25254
     ]
   },
   "120": {
@@ -289,7 +289,7 @@
       }
     },
     "tokens": [
-      24852
+      24637
     ]
   },
   "121": {
@@ -303,7 +303,7 @@
       }
     },
     "tokens": [
-      2700
+      2675
     ]
   },
   "122": {
@@ -315,7 +315,10 @@
         "name": "聖潔魂靈",
         "desc": "阿茲莫里魂靈已晉升為聖潔魂靈"
       }
-    }
+    },
+    "tokens": [
+      26579
+    ]
   },
   "123": {
     "name": "Ancient Trove",
@@ -328,7 +331,7 @@
       }
     },
     "tokens": [
-      5436
+      5361
     ]
   },
   "124": {
@@ -342,7 +345,7 @@
       }
     },
     "tokens": [
-      12660
+      12427
     ]
   },
   "125": {
@@ -356,7 +359,7 @@
       }
     },
     "tokens": [
-      2403
+      2382
     ]
   },
   "126": {
@@ -370,7 +373,7 @@
       }
     },
     "tokens": [
-      25137
+      24946
     ]
   },
   "127": {
@@ -395,7 +398,7 @@
       }
     },
     "tokens": [
-      25919
+      25769
     ]
   },
   "129": {
@@ -409,7 +412,7 @@
       }
     },
     "tokens": [
-      25096
+      24896
     ]
   },
   "130": {
@@ -423,21 +426,21 @@
       }
     },
     "tokens": [
-      12882
+      12649
     ]
   },
   "131": {
     "name": "Azmeri Bloodline",
     "icon": "Anarchy4",
-    "desc": "Contains an additional Rogue Exile and 2 additional Azmeri Spirits\nRogue Exiles are Possessed when a Possessed Monster is killed in Area",
+    "desc": "Contains an additional Rogue Exile and 2 additional Azmeri Spirits\nRogue Exiles are Possessed with another random Azmeri Spirit when Possessed",
     "translates": {
       "traditional chinese": {
         "name": "阿茲莫里血脈",
-        "desc": "含有額外1名盜賊流亡者和2個阿茲莫里魂靈\n盜賊流亡者在區域內有被附身怪物被擊殺時會被附身"
+        "desc": "含有額外 1 名盜賊流亡者和額外 2 個阿茲莫里魂靈\n盜賊流亡者在被附身時，還會受到另一個隨機的阿茲莫里魂靈附身"
       }
     },
     "tokens": [
-      25431
+      25259
     ]
   },
   "132": {
@@ -451,7 +454,7 @@
       }
     },
     "tokens": [
-      25036
+      24830
     ]
   },
   "133": {
@@ -465,7 +468,7 @@
       }
     },
     "tokens": [
-      24109
+      23885
     ]
   },
   "134": {
@@ -490,7 +493,7 @@
       }
     },
     "tokens": [
-      2192
+      2174
     ]
   },
   "136": {
@@ -504,7 +507,7 @@
       }
     },
     "tokens": [
-      24774
+      24553
     ]
   },
   "137": {
@@ -540,7 +543,7 @@
       }
     },
     "tokens": [
-      1240
+      1228
     ]
   },
   "140": {
@@ -554,7 +557,7 @@
       }
     },
     "tokens": [
-      4732
+      4664
     ]
   },
   "141": {
@@ -568,7 +571,7 @@
       }
     },
     "tokens": [
-      26468
+      26335
     ]
   },
   "142": {
@@ -582,7 +585,7 @@
       }
     },
     "tokens": [
-      26469
+      26336
     ]
   },
   "143": {
@@ -596,7 +599,7 @@
       }
     },
     "tokens": [
-      14489
+      14245
     ]
   },
   "144": {
@@ -610,7 +613,7 @@
       }
     },
     "tokens": [
-      26470
+      26337
     ]
   },
   "145": {
@@ -624,7 +627,7 @@
       }
     },
     "tokens": [
-      26471
+      26338
     ]
   },
   "146": {
@@ -638,7 +641,7 @@
       }
     },
     "tokens": [
-      25131
+      24940
     ]
   },
   "147": {
@@ -652,7 +655,7 @@
       }
     },
     "tokens": [
-      5503
+      5428
     ]
   },
   "148": {
@@ -677,7 +680,7 @@
       }
     },
     "tokens": [
-      25423
+      25251
     ]
   },
   "150": {
@@ -691,7 +694,7 @@
       }
     },
     "tokens": [
-      4739
+      4671
     ]
   },
   "151": {
@@ -705,13 +708,13 @@
       }
     },
     "tokens": [
-      20106
+      19822
     ]
   },
   "152": {
     "name": "Exceptional Find",
     "icon": "ExceptionalItemsBodyArmour",
-    "desc": "1000% increased Exceptional Items found in Area\nMonster may drop anyExceptional Items",
+    "desc": "1000% increased Exceptional Items found in Area\nMonster may drop any Exceptional Items",
     "translates": {
       "traditional chinese": {
         "name": "卓越發現",
@@ -719,7 +722,7 @@
       }
     },
     "tokens": [
-      25443
+      25273
     ]
   },
   "153": {
@@ -733,7 +736,7 @@
       }
     },
     "tokens": [
-      25862
+      25704
     ]
   },
   "154": {
@@ -747,7 +750,7 @@
       }
     },
     "tokens": [
-      25863
+      25705
     ]
   },
   "155": {
@@ -761,7 +764,7 @@
       }
     },
     "tokens": [
-      25864
+      25706
     ]
   },
   "156": {
@@ -775,7 +778,7 @@
       }
     },
     "tokens": [
-      25865
+      25707
     ]
   },
   "157": {
@@ -789,7 +792,7 @@
       }
     },
     "tokens": [
-      25866
+      25708
     ]
   },
   "158": {
@@ -803,7 +806,7 @@
       }
     },
     "tokens": [
-      25867
+      25709
     ]
   },
   "159": {
@@ -817,7 +820,7 @@
       }
     },
     "tokens": [
-      21955
+      21689
     ]
   },
   "160": {
@@ -831,7 +834,7 @@
       }
     },
     "tokens": [
-      21625
+      21352
     ]
   },
   "161": {
@@ -845,7 +848,7 @@
       }
     },
     "tokens": [
-      1360
+      1349
     ]
   },
   "162": {
@@ -859,7 +862,7 @@
       }
     },
     "tokens": [
-      24893
+      24679
     ]
   },
   "163": {
@@ -873,7 +876,7 @@
       }
     },
     "tokens": [
-      4799
+      4731
     ]
   },
   "164": {
@@ -898,7 +901,7 @@
       }
     },
     "tokens": [
-      8342
+      8239
     ]
   },
   "166": {
@@ -934,7 +937,7 @@
       }
     },
     "tokens": [
-      27270
+      27778
     ]
   },
   "169": {
@@ -948,7 +951,7 @@
       }
     },
     "tokens": [
-      27253
+      27763
     ]
   },
   "170": {
@@ -969,7 +972,7 @@
     "translates": {
       "traditional chinese": {
         "name": "玩家藏身處詞綴",
-        "desc": "Complete all Player Hideout Modified Maps to receive a Reward"
+        "desc": "完成所有擁有玩家藏身處詞綴的地圖以獲取一個獎勵"
       }
     }
   },
@@ -1003,6 +1006,841 @@
       "traditional chinese": {
         "name": "藏身處",
         "desc": "區域清空時可以作為藏身處"
+      }
+    }
+  },
+  "175": {
+    "name": "Karui Militia",
+    "icon": "KnightBannerKarui",
+    "desc": "Defended by 15 additional packs of Karui",
+    "translates": {
+      "traditional chinese": {
+        "name": "凋落入侵",
+        "desc": "區域由額外 15 群卡魯人守衛"
+      }
+    },
+    "tokens": [
+      29831
+    ]
+  },
+  "176": {
+    "name": "Ezomyte Militia",
+    "icon": "KnightBannerEzomyte",
+    "desc": "Defended by 15 additional packs of Ezomyte",
+    "translates": {
+      "traditional chinese": {
+        "name": "腐敗入侵",
+        "desc": "區域由額外 15 群艾茲麥人守衛"
+      }
+    },
+    "tokens": [
+      29832
+    ]
+  },
+  "177": {
+    "name": "Maraketh Militia",
+    "icon": "KnightBannerMaraketh",
+    "desc": "Defended by 15 additional packs of Maraketh",
+    "translates": {
+      "traditional chinese": {
+        "name": "冠軍入侵",
+        "desc": "區域由額外 15 群馬拉克斯人守衛"
+      }
+    },
+    "tokens": [
+      29833
+    ]
+  },
+  "178": {
+    "name": "Karui Scouts",
+    "icon": "KnightBannerKarui",
+    "desc": "Invaded by 15 additional packs of Karui",
+    "translates": {
+      "traditional chinese": {
+        "name": "艾茲麥神殿",
+        "desc": "區域正遭到額外 15 群卡魯人入侵"
+      }
+    },
+    "tokens": [
+      29834
+    ]
+  },
+  "179": {
+    "name": "Ezomyte Scouts",
+    "icon": "KnightBannerEzomyte",
+    "desc": "Invaded by 15 additional packs of Ezomyte",
+    "translates": {
+      "traditional chinese": {
+        "name": "符文哨兵",
+        "desc": "區域正遭到額外 15 群艾茲麥人入侵"
+      }
+    },
+    "tokens": [
+      29835
+    ]
+  },
+  "180": {
+    "name": "Maraketh Scouts",
+    "icon": "KnightBannerMaraketh",
+    "desc": "Invaded by 15 additional packs of Maraketh",
+    "translates": {
+      "traditional chinese": {
+        "name": "符文怨魂",
+        "desc": "區域正遭到額外 15 群馬拉克斯人入侵"
+      }
+    },
+    "tokens": [
+      29836
+    ]
+  },
+  "181": {
+    "name": "Karui Uprising",
+    "icon": "KnightBannerKarui",
+    "desc": "Defended by 20 additional packs of Karui and their leader",
+    "translates": {
+      "traditional chinese": {
+        "name": "召喚法陣",
+        "desc": "區域由額外 20 群卡魯人及其首領守衛"
+      }
+    }
+  },
+  "182": {
+    "name": "Ezomyte Uprising",
+    "icon": "KnightBannerEzomyte",
+    "desc": "Defended by 20 additional packs of Ezomyte and their leader",
+    "translates": {
+      "traditional chinese": {
+        "name": "艾茲麥入侵",
+        "desc": "區域由額外 20 群艾茲麥人及其首領守衛"
+      }
+    }
+  },
+  "183": {
+    "name": "Maraketh Uprising",
+    "icon": "KnightBannerMaraketh",
+    "desc": "Defended by 20 additional packs of Maraketh and their leader",
+    "translates": {
+      "traditional chinese": {
+        "name": "艾茲麥入侵 II",
+        "desc": "區域由額外 20 群馬拉克斯人及其首領守衛"
+      }
+    }
+  },
+  "184": {
+    "name": "Karui Invasion",
+    "icon": "KnightBannerKarui",
+    "desc": "Invaded by 20 additional packs of Karui and their leader",
+    "translates": {
+      "traditional chinese": {
+        "name": "艾茲麥入侵 III",
+        "desc": "區域正遭到額外 20 群卡魯人及其首領入侵"
+      }
+    }
+  },
+  "185": {
+    "name": "Ezomyte Invasion",
+    "icon": "KnightBannerEzomyte",
+    "desc": "Invaded by 20 additional packs of Ezomyte and their leader",
+    "translates": {
+      "traditional chinese": {
+        "name": "艾茲麥入侵 IV",
+        "desc": "區域正遭到額外 20 群艾茲麥人及其首領入侵"
+      }
+    }
+  },
+  "186": {
+    "name": "Maraketh Invasion",
+    "icon": "KnightBannerMaraketh",
+    "desc": "Invaded by 20 additional packs of Maraketh and their leader",
+    "translates": {
+      "traditional chinese": {
+        "name": "馬拉克斯神殿",
+        "desc": "區域正遭到額外 20 群馬拉克斯人及其首領入侵"
+      }
+    }
+  },
+  "187": {
+    "name": "Bloodbound Scouts",
+    "icon": "IncreasedMaximumLifeNode",
+    "desc": "Invaded by 15 additional packs of Bloodbound",
+    "translates": {
+      "traditional chinese": {
+        "name": "叛離巨靈",
+        "desc": "區域正遭到額外 15 群血縛者入侵"
+      }
+    },
+    "tokens": [
+      29847
+    ]
+  },
+  "188": {
+    "name": "Bloodbound Invasion",
+    "icon": "IncreasedMaximumLifeNode",
+    "desc": "Invaded by 25 additional packs of Bloodbound",
+    "translates": {
+      "traditional chinese": {
+        "name": "馬拉克斯入侵",
+        "desc": "區域正遭到額外 25 群血縛者入侵"
+      }
+    }
+  },
+  "189": {
+    "name": "Well Provisioned Army",
+    "icon": "BossMapDrops",
+    "desc": "100% increased Rarity of items found in area",
+    "translates": {
+      "traditional chinese": {
+        "name": "馬拉克斯入侵 II",
+        "desc": "區域中找到的物品稀有度增加 100%"
+      }
+    }
+  },
+  "190": {
+    "name": "Envigorating Combat",
+    "icon": "BossNotableGrantMoreExperience",
+    "desc": "Monsters grant 200% increased Experience",
+    "translates": {
+      "traditional chinese": {
+        "name": "馬拉克斯入侵 III",
+        "desc": "怪物給予的經驗值增加 200%"
+      }
+    }
+  },
+  "191": {
+    "name": "Advanced Tutelage",
+    "icon": "MapDuplication",
+    "desc": "Monsters have +1 Level",
+    "translates": {
+      "traditional chinese": {
+        "name": "馬拉克斯入侵 IV",
+        "desc": "怪物等級 +1"
+      }
+    },
+    "tokens": [
+      9620
+    ]
+  },
+  "192": {
+    "name": "Expert Armies",
+    "icon": "AreaofEffectofMinionsNotable",
+    "desc": "Monsters have 30% increased Effectiveness",
+    "translates": {
+      "traditional chinese": {
+        "name": "被囚禁的巨靈",
+        "desc": "怪物增加 30%強度"
+      }
+    },
+    "tokens": [
+      24148
+    ]
+  },
+  "193": {
+    "name": "Energized Military",
+    "icon": "ItemQuantityandRarity",
+    "desc": "All Monsters are at least Magic",
+    "translates": {
+      "traditional chinese": {
+        "name": "卡魯神殿",
+        "desc": "所有怪物至少為魔法"
+      }
+    }
+  },
+  "194": {
+    "name": "Battle Buddies",
+    "icon": "GenericMinionNotable",
+    "desc": "All Rare Monsters are Duplicated",
+    "translates": {
+      "traditional chinese": {
+        "name": "祖靈圖騰",
+        "desc": "所有稀有怪物會被複製"
+      }
+    },
+    "tokens": [
+      21393
+    ]
+  },
+  "195": {
+    "name": "Extra Technique",
+    "icon": "RareMonstersnode",
+    "desc": "Rare Monsters have 1 additional random Modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "卡魯入侵",
+        "desc": "稀有怪物擁有 1 個額外的隨機詞綴"
+      }
+    },
+    "tokens": [
+      14846
+    ]
+  },
+  "196": {
+    "name": "Fortified Field",
+    "icon": "ModifierTier",
+    "desc": "Area has 2 additional random Waystone Modifiers",
+    "translates": {
+      "traditional chinese": {
+        "name": "卡魯入侵 II",
+        "desc": "區域有 2 個額外的隨機換界石詞綴"
+      }
+    }
+  },
+  "197": {
+    "name": "Risen Sanguar",
+    "icon": "BloodMageHigherSpellBaseCritStrike",
+    "desc": "Blood from slain Enemies merges to summon the Sanguar",
+    "translates": {
+      "traditional chinese": {
+        "name": "卡魯入侵 III",
+        "desc": "被擊殺敵人的鮮血會匯聚並召喚桑古爾"
+      }
+    },
+    "tokens": [
+      2272
+    ]
+  },
+  "198": {
+    "name": "Bloodbound Rogues",
+    "icon": "BloodPhysicalDamageExtraGore",
+    "desc": "Contains 2 additional Bloodbound Rogue Exiles",
+    "translates": {
+      "traditional chinese": {
+        "name": "血縛盜賊流亡者",
+        "desc": "含有額外 2 名血縛盜賊流亡者"
+      }
+    },
+    "tokens": [
+      29972
+    ]
+  },
+  "199": {
+    "name": "Romira's Devoted",
+    "icon": "BloodSiphon",
+    "desc": "Contains 2 additional Shrines to Romira",
+    "translates": {
+      "traditional chinese": {
+        "name": "羅米拉的信徒",
+        "desc": "含有額外 2 座供奉羅米拉的神殿"
+      }
+    },
+    "tokens": [
+      29932
+    ]
+  },
+  "200": {
+    "name": "Bloodbound Feeder",
+    "icon": "BloodMageNode",
+    "desc": "Contains a Bloodbound Feeder",
+    "translates": {
+      "traditional chinese": {
+        "name": "血縛吞噬者",
+        "desc": "含有一個血縛吞噬者"
+      }
+    },
+    "tokens": [
+      29973
+    ]
+  },
+  "201": {
+    "name": "Lattices of Blood",
+    "icon": "AcolyteOfChayulaExtraChaosDamageRed",
+    "desc": "Contains 2 additional Essence Packs\nEssence Monsters are Bloodbound",
+    "translates": {
+      "traditional chinese": {
+        "name": "鮮血晶格",
+        "desc": "含有額外 2 個精髓怪物群\n精髓怪物皆為血縛者"
+      }
+    },
+    "tokens": [
+      30003
+    ]
+  },
+  "202": {
+    "name": "Blood Soaked Stones",
+    "icon": "TasteforBlood",
+    "desc": "Contains an additional Summoning Circle\nSummoning Circles are bent to the will of Romira",
+    "translates": {
+      "traditional chinese": {
+        "name": "血浸之石",
+        "desc": "含有額外 1 座召喚法陣\n召喚法陣受羅米拉的意志所支配"
+      }
+    },
+    "tokens": [
+      30004
+    ]
+  },
+  "203": {
+    "name": "Sanguine Stashes",
+    "icon": "HeistNotable1",
+    "desc": "Contains an additional Strongboxes\nStrongboxes summon Bloodbound Rare monsters",
+    "translates": {
+      "traditional chinese": {
+        "name": "腥紅藏匿處",
+        "desc": "含有額外 1 個保險箱\n保險箱會召喚血縛稀有怪物"
+      }
+    },
+    "tokens": [
+      30005
+    ]
+  },
+  "204": {
+    "name": "Sovereignty of the Bloodbound",
+    "icon": "BloodMageHigherSpellBaseCritStrike",
+    "desc": "All Extra Content has a chance to be infuenced by the Sanguar",
+    "translates": {
+      "traditional chinese": {
+        "name": "血縛者的統治",
+        "desc": "所有額外內容皆有機率受到桑古爾的影響"
+      }
+    },
+    "tokens": [
+      30007
+    ]
+  },
+  "205": {
+    "name": "Crimson Wildwood",
+    "icon": "DruidGenericShapeshiftNotable",
+    "desc": "Contains The Crimson Wildwood",
+    "translates": {
+      "traditional chinese": {
+        "name": "緋紅荒林",
+        "desc": "含有緋紅荒林"
+      }
+    }
+  },
+  "206": {
+    "name": "Ezomyte Castle",
+    "icon": "AtlasIconContentCrownBlue",
+    "desc": "A powerful Ezomyte Stronghold guarded by a Castle Lord",
+    "translates": {
+      "traditional chinese": {
+        "name": "艾茲麥城堡",
+        "desc": "由城主鎮守的強大艾茲麥要塞"
+      }
+    }
+  },
+  "207": {
+    "name": "Maraketh Castle",
+    "icon": "AtlasIconContentCrownYellow",
+    "desc": "A powerful Maraketh Stronghold guarded by a Castle Lord",
+    "translates": {
+      "traditional chinese": {
+        "name": "馬拉克斯城堡",
+        "desc": "由城主鎮守的強大馬拉克斯要塞"
+      }
+    }
+  },
+  "208": {
+    "name": "Karui Castle",
+    "icon": "AtlasIconContentCrownGreen",
+    "desc": "A powerful Karui Stronghold guarded by a Castle Lord",
+    "translates": {
+      "traditional chinese": {
+        "name": "卡魯城堡",
+        "desc": "由城主鎮守的強大卡魯要塞"
+      }
+    }
+  },
+  "209": {
+    "name": "Precursor Tower",
+    "icon": "AtlasIconCitadelTower",
+    "desc": "Grants additional Atlas Passive Points on Completion",
+    "translates": {
+      "traditional chinese": {
+        "name": "先行者高塔",
+        "desc": "完成時獲得額外的輿圖天賦點數"
+      }
+    }
+  },
+  "210": {
+    "name": "War Supplies",
+    "icon": "StrongboxNode1",
+    "desc": "Abundant with War Supplies",
+    "translates": {
+      "traditional chinese": {
+        "name": "軍需物資",
+        "desc": "充裕軍需物資"
+      }
+    },
+    "tokens": [
+      29935
+    ]
+  },
+  "211": {
+    "name": "Ezomyte Castle Guards",
+    "icon": "AtlasIconContentAttackBlue",
+    "desc": "Defeat all Guards to enable an attack on the Castle",
+    "translates": {
+      "traditional chinese": {
+        "name": "艾茲麥城衛",
+        "desc": "擊敗所有守衛以發動對城堡的進攻"
+      }
+    }
+  },
+  "212": {
+    "name": "Maraketh Castle Guards",
+    "icon": "AtlasIconContentAttackYellow",
+    "desc": "Defeat all Guards to enable an attack on the Castle",
+    "translates": {
+      "traditional chinese": {
+        "name": "馬拉克斯城衛",
+        "desc": "擊敗所有守衛以發動對城堡的進攻"
+      }
+    }
+  },
+  "213": {
+    "name": "Karui Castle Guards",
+    "icon": "AtlasIconContentAttackGreen",
+    "desc": "Defeat all Guards to enable an attack on the Castle",
+    "translates": {
+      "traditional chinese": {
+        "name": "卡魯城衛",
+        "desc": "擊敗所有守衛以發動對城堡的進攻"
+      }
+    }
+  },
+  "214": {
+    "name": "Domain of Brambles",
+    "icon": "WallofThorns2",
+    "desc": "Contains The Black Crow and many packs bramble beasts",
+    "translates": {
+      "traditional chinese": {
+        "name": "Domain of Brambles",
+        "desc": "Contains The Black Crow and many packs bramble beasts"
+      }
+    },
+    "tokens": [
+      30118
+    ]
+  },
+  "215": {
+    "name": "Domain of Vermin",
+    "icon": "SandDjinnCorpseBeetles",
+    "desc": "Contains Gorian, the Moving Earth and many packs of their brood of vermin",
+    "translates": {
+      "traditional chinese": {
+        "name": "Domain of Vermin",
+        "desc": "Contains Gorian, the Moving Earth and many packs of their brood of vermin"
+      }
+    },
+    "tokens": [
+      30119
+    ]
+  },
+  "216": {
+    "name": "Domain of the Chimera",
+    "icon": "ElementalDamageRanger",
+    "desc": "Contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+    "translates": {
+      "traditional chinese": {
+        "name": "Domain of the Chimera",
+        "desc": "Contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements"
+      }
+    },
+    "tokens": [
+      30120
+    ]
+  },
+  "217": {
+    "name": "Domain of Hyenas",
+    "icon": "MultipleBeastCompanionsKeystone",
+    "desc": "Contains Caedron, the Hyena Lord and many packs of lesser beasts",
+    "translates": {
+      "traditional chinese": {
+        "name": "Domain of Hyenas",
+        "desc": "Contains Caedron, the Hyena Lord and many packs of lesser beasts"
+      }
+    },
+    "tokens": [
+      30121
+    ]
+  },
+  "218": {
+    "name": "Domain of Great Apes",
+    "icon": "DruidShapeshiftBearNotable",
+    "desc": "Contains Zekoa, the Headcrusher and many packs of brutish quadrapeds",
+    "translates": {
+      "traditional chinese": {
+        "name": "Domain of Great Apes",
+        "desc": "Contains Zekoa, the Headcrusher and many packs of brutish quadrapeds"
+      }
+    },
+    "tokens": [
+      30122
+    ]
+  },
+  "219": {
+    "name": "Domain of Plague",
+    "icon": "bonesmasher",
+    "desc": "Contains Chetza, the Feathered Plague and many packs of mutated wildlife",
+    "translates": {
+      "traditional chinese": {
+        "name": "Domain of Plague",
+        "desc": "Contains Chetza, the Feathered Plague and many packs of mutated wildlife"
+      }
+    },
+    "tokens": [
+      30123
+    ]
+  },
+  "220": {
+    "name": "Domain of Arachnoids",
+    "icon": "WildspeakerCompanionDmgWeapon",
+    "desc": "Contains Karash, The Dune Dweller and many packs of arachnoids",
+    "translates": {
+      "traditional chinese": {
+        "name": "Domain of Arachnoids",
+        "desc": "Contains Karash, The Dune Dweller and many packs of arachnoids"
+      }
+    },
+    "tokens": [
+      30124
+    ]
+  },
+  "221": {
+    "name": "Domain of Brine",
+    "icon": "WaterDjinnCommandOasis",
+    "desc": "Contains The Sandstrider and many packs aquatic mutations",
+    "translates": {
+      "traditional chinese": {
+        "name": "Domain of Brine",
+        "desc": "Contains The Sandstrider and many packs aquatic mutations"
+      }
+    },
+    "tokens": [
+      30125
+    ]
+  },
+  "222": {
+    "name": "Precursor Fragment: Breach",
+    "icon": "AtlasIconContentBreach",
+    "desc": "Area has an additional Breach modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Breach",
+        "desc": "Area has an additional Breach modifier"
+      }
+    }
+  },
+  "223": {
+    "name": "Precursor Fragment: Delirium",
+    "icon": "AtlasIconContentDelirium",
+    "desc": "Area has an additional Delirium modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Delirium",
+        "desc": "Area has an additional Delirium modifier"
+      }
+    }
+  },
+  "224": {
+    "name": "Precursor Fragment: Ritual",
+    "icon": "AtlasIconContentRitual",
+    "desc": "Area has an additional Ritual modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Ritual",
+        "desc": "Area has an additional Ritual modifier"
+      }
+    }
+  },
+  "225": {
+    "name": "Precursor Fragment: Expedition",
+    "icon": "AtlasIconContentExpedition",
+    "desc": "Area has an additional Expedition modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Expedition",
+        "desc": "Area has an additional Expedition modifier"
+      }
+    }
+  },
+  "226": {
+    "name": "Precursor Fragment: Temple",
+    "icon": "AtlasIconContentIncursion",
+    "desc": "Area has an additional Temple modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Temple",
+        "desc": "Area has an additional Temple modifier"
+      }
+    }
+  },
+  "227": {
+    "name": "Precursor Fragment: Powerful Map Boss",
+    "icon": "AtlasIconContentMapBoss",
+    "desc": "Area has an additional Powerful Boss modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Powerful Map Boss",
+        "desc": "Area has an additional Powerful Boss modifier"
+      }
+    }
+  },
+  "228": {
+    "name": "Precursor Fragment: Abyss",
+    "icon": "AtlasIconContentAbyss",
+    "desc": "Area has an additional Abyss modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Abyss",
+        "desc": "Area has an additional Abyss modifier"
+      }
+    }
+  },
+  "229": {
+    "name": "Precursor Fragment: Generic Bonus",
+    "icon": "ItemQuantityandRarity",
+    "desc": "Area has an additional Generic Bonus modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Generic Bonus",
+        "desc": "Area has an additional Generic Bonus modifier"
+      }
+    }
+  },
+  "230": {
+    "name": "Precursor Fragment: Strongbox",
+    "icon": "StrongboxNode1",
+    "desc": "Area has an additional Strongbox modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Strongbox",
+        "desc": "Area has an additional Strongbox modifier"
+      }
+    }
+  },
+  "231": {
+    "name": "Precursor Fragment: Azmeri Spirit",
+    "icon": "AzmeriSpiritsNode",
+    "desc": "Area has an additional Azmeri Spirit modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Azmeri Spirit",
+        "desc": "Area has an additional Azmeri Spirit modifier"
+      }
+    }
+  },
+  "232": {
+    "name": "Precursor Fragment: Essence",
+    "icon": "EssenceNode1",
+    "desc": "Area has an additional Essence modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Essence",
+        "desc": "Area has an additional Essence modifier"
+      }
+    }
+  },
+  "233": {
+    "name": "Precursor Fragment: Shrines",
+    "icon": "ShrinesNode",
+    "desc": "Area has an additional Shrines modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Shrines",
+        "desc": "Area has an additional Shrines modifier"
+      }
+    }
+  },
+  "234": {
+    "name": "Precursor Fragment: Summoning Circles",
+    "icon": "StoneCirclesNode",
+    "desc": "Area has an additional Summoning Circles modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Summoning Circles",
+        "desc": "Area has an additional Summoning Circles modifier"
+      }
+    }
+  },
+  "235": {
+    "name": "Precursor Fragment: Rogue Exiles",
+    "icon": "AnarchyNode1",
+    "desc": "Area has an additional Rogue Exiles modifier",
+    "translates": {
+      "traditional chinese": {
+        "name": "Precursor Fragment: Rogue Exiles",
+        "desc": "Area has an additional Rogue Exiles modifier"
+      }
+    }
+  },
+  "236": {
+    "name": "Citadel Improved",
+    "icon": "BossNotablePlusOneLevel",
+    "desc": "Citadel Boss has reached their Pinnacle of Power",
+    "translates": {
+      "traditional chinese": {
+        "name": "Citadel Improved",
+        "desc": "Citadel Boss has reached their Pinnacle of Power"
+      }
+    }
+  },
+  "237": {
+    "name": "Found Strongboxes",
+    "icon": "StrongboxNode1",
+    "desc": "Contains 3 additional Strongboxes",
+    "translates": {
+      "traditional chinese": {
+        "name": "Found Strongboxes",
+        "desc": "Contains 3 additional Strongboxes"
+      }
+    }
+  },
+  "238": {
+    "name": "Wild Azmeri Spirits",
+    "icon": "AzmeriSpiritsNode",
+    "desc": "Contains 2 additional Azmeri Spirits",
+    "translates": {
+      "traditional chinese": {
+        "name": "Wild Azmeri Spirits",
+        "desc": "Contains 2 additional Azmeri Spirits"
+      }
+    }
+  },
+  "239": {
+    "name": "Scattered Essences",
+    "icon": "EssenceNode1",
+    "desc": "Contains 2 additional Essence Packs",
+    "translates": {
+      "traditional chinese": {
+        "name": "Scattered Essences",
+        "desc": "Contains 2 additional Essence Packs"
+      }
+    },
+    "tokens": [
+      4612
+    ]
+  },
+  "240": {
+    "name": "Nature's Shrines",
+    "icon": "ShrinesNode",
+    "desc": "Contains 2 additional Shrines",
+    "translates": {
+      "traditional chinese": {
+        "name": "Nature's Shrines",
+        "desc": "Contains 2 additional Shrines"
+      }
+    }
+  },
+  "241": {
+    "name": "Scattering Stones",
+    "icon": "StoneCirclesNode",
+    "desc": "Contains 2 additional Summoning Circles",
+    "translates": {
+      "traditional chinese": {
+        "name": "Scattering Stones",
+        "desc": "Contains 2 additional Summoning Circles"
+      }
+    }
+  },
+  "242": {
+    "name": "Poaching Rogues",
+    "icon": "AnarchyNode1",
+    "desc": "Contains 2 additional Rogue Exiles",
+    "translates": {
+      "traditional chinese": {
+        "name": "Poaching Rogues",
+        "desc": "Contains 2 additional Rogue Exiles"
       }
     }
   },
@@ -1072,7 +1910,7 @@
       }
     },
     "tokens": [
-      24924
+      24714
     ]
   }
 }
