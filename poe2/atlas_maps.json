@@ -3214,12 +3214,12 @@
     "bosses": [
       {
         "id": "SentinelMaceConquerorsBossEndGame",
-        "name": "黃昏使者．斯泰諾",
+        "name": "玷污誓言．席格伯特",
         "name_en": "Sigbert of the Sullied Oath"
       },
       {
         "id": "SentinelUnarmedConquerorsBossEndGame",
-        "name": "黎明呼喚者．崔維安",
+        "name": "破碎教則．戈德溫",
         "name_en": "Godwin of the Shattered Creed"
       }
     ]
@@ -3412,7 +3412,7 @@
     "bosses": [
       {
         "id": "ShakariConquerorsBossEndGame",
-        "name": "沙地潛獵者．吉爾加基爾",
+        "name": "沙丘居民．卡拉許",
         "name_en": "Karash, The Dune Dweller"
       }
     ]
@@ -3859,7 +3859,7 @@
     "bosses": [
       {
         "id": "MidwifeBossMAP_",
-        "name": "貧民保姆．愛爾薩",
+        "name": "閹割者．瑪戈",
         "name_en": "Margot, the Castrator"
       }
     ]
@@ -3895,7 +3895,7 @@
     "bosses": [
       {
         "id": "EssiePaulius_PauliusMAP_",
-        "name": "Mortin, the Sworn Guardian",
+        "name": "誓約守護者．莫廷",
         "name_en": "Mortin, the Sworn Guardian"
       }
     ]
@@ -3931,7 +3931,7 @@
     "bosses": [
       {
         "id": "HarbourGuardBossMAP_",
-        "name": "監守中士．奧迪格",
+        "name": "征服者．雷諾爾",
         "name_en": "Raynor, the Subjugator"
       }
     ]
@@ -3949,7 +3949,7 @@
     "bosses": [
       {
         "id": "TwilightOrderTenderizerMAP_",
-        "name": "救世者之槌．馬格努斯",
+        "name": "清算之槌．烏爾托爾",
         "name_en": "Ultor, Reckoning's Hammer"
       }
     ]
@@ -3967,7 +3967,7 @@
     "bosses": [
       {
         "id": "CyclopsBoss_MAP",
-        "name": "特拉特斯獨眼巨人．薩克斯",
+        "name": "獨眼者．特里維頓",
         "name_en": "Trividon, the One-Eyed"
       }
     ]
@@ -4003,7 +4003,7 @@
     "bosses": [
       {
         "id": "GemlingBossMAP_",
-        "name": "覆殼惡魔．特里托",
+        "name": "寶石覆殼者．奈托爾",
         "name_en": "Netor, the Gem-Crusted"
       }
     ]
@@ -4074,7 +4074,7 @@
     "bosses": [
       {
         "id": "GemlingBossMAP_",
-        "name": "覆殼惡魔．特里托",
+        "name": "寶石覆殼者．奈托爾",
         "name_en": "Netor, the Gem-Crusted"
       }
     ]
@@ -4218,7 +4218,7 @@
     "bosses": [
       {
         "id": "EssiePaulius_PauliusMAP_",
-        "name": "Mortin, the Sworn Guardian",
+        "name": "誓約守護者．莫廷",
         "name_en": "Mortin, the Sworn Guardian"
       }
     ]
@@ -4236,7 +4236,7 @@
     "bosses": [
       {
         "id": "TwilightOrderTenderizerMAP_",
-        "name": "救世者之槌．馬格努斯",
+        "name": "清算之槌．烏爾托爾",
         "name_en": "Ultor, Reckoning's Hammer"
       }
     ]

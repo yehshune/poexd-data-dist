@@ -1504,8 +1504,8 @@
     "desc": "Contains The Black Crow and many packs bramble beasts",
     "translates": {
       "traditional chinese": {
-        "name": "Domain of Brambles",
-        "desc": "Contains The Black Crow and many packs bramble beasts"
+        "name": "刺荊領域",
+        "desc": "含有黑鴉和多群刺荊野獸"
       }
     },
     "tokens": [
@@ -1518,8 +1518,8 @@
     "desc": "Contains Gorian, the Moving Earth and many packs of their brood of vermin",
     "translates": {
       "traditional chinese": {
-        "name": "Domain of Vermin",
-        "desc": "Contains Gorian, the Moving Earth and many packs of their brood of vermin"
+        "name": "害獸領域",
+        "desc": "含有移動大地．戈里安和牠的多群害獸子嗣"
       }
     },
     "tokens": [
@@ -1532,8 +1532,8 @@
     "desc": "Contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
     "translates": {
       "traditional chinese": {
-        "name": "Domain of the Chimera",
-        "desc": "Contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements"
+        "name": "龍蜥領域",
+        "desc": "含有裂齒獸．席羅佐瑪和多群受元素灌注的野獸"
       }
     },
     "tokens": [
@@ -1546,8 +1546,8 @@
     "desc": "Contains Caedron, the Hyena Lord and many packs of lesser beasts",
     "translates": {
       "traditional chinese": {
-        "name": "Domain of Hyenas",
-        "desc": "Contains Caedron, the Hyena Lord and many packs of lesser beasts"
+        "name": "土狼領域",
+        "desc": "含有土狼領主．凱爾壯和多群低等野獸"
       }
     },
     "tokens": [
@@ -1560,8 +1560,8 @@
     "desc": "Contains Zekoa, the Headcrusher and many packs of brutish quadrapeds",
     "translates": {
       "traditional chinese": {
-        "name": "Domain of Great Apes",
-        "desc": "Contains Zekoa, the Headcrusher and many packs of brutish quadrapeds"
+        "name": "巨猿領域",
+        "desc": "含有碎顱者．澤寇亞和多群兇蠻的四足動物"
       }
     },
     "tokens": [
@@ -1574,8 +1574,8 @@
     "desc": "Contains Chetza, the Feathered Plague and many packs of mutated wildlife",
     "translates": {
       "traditional chinese": {
-        "name": "Domain of Plague",
-        "desc": "Contains Chetza, the Feathered Plague and many packs of mutated wildlife"
+        "name": "瘟疫領域",
+        "desc": "含有羽毛瘟疫．切札和多群變異野生動物"
       }
     },
     "tokens": [
@@ -1588,8 +1588,8 @@
     "desc": "Contains Karash, The Dune Dweller and many packs of arachnoids",
     "translates": {
       "traditional chinese": {
-        "name": "Domain of Arachnoids",
-        "desc": "Contains Karash, The Dune Dweller and many packs of arachnoids"
+        "name": "蛛形生物領域",
+        "desc": "含有沙丘居民．卡拉許和多群蛛形生物"
       }
     },
     "tokens": [
@@ -1602,8 +1602,8 @@
     "desc": "Contains The Sandstrider and many packs aquatic mutations",
     "translates": {
       "traditional chinese": {
-        "name": "Domain of Brine",
-        "desc": "Contains The Sandstrider and many packs aquatic mutations"
+        "name": "鹵水領域",
+        "desc": "含有沙行者和多群水生變異生物"
       }
     },
     "tokens": [
@@ -1616,8 +1616,8 @@
     "desc": "Area has an additional Breach modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Breach",
-        "desc": "Area has an additional Breach modifier"
+        "name": "先行者之力碎片：裂痕",
+        "desc": "區域有一個額外的裂痕詞綴"
       }
     }
   },
@@ -1627,8 +1627,8 @@
     "desc": "Area has an additional Delirium modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Delirium",
-        "desc": "Area has an additional Delirium modifier"
+        "name": "先行者之力碎片：譫妄",
+        "desc": "區域有一個額外的譫妄詞綴"
       }
     }
   },
@@ -1638,8 +1638,8 @@
     "desc": "Area has an additional Ritual modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Ritual",
-        "desc": "Area has an additional Ritual modifier"
+        "name": "先行者之力碎片：祭祀",
+        "desc": "區域有一個額外的祭祀詞綴"
       }
     }
   },
@@ -1649,8 +1649,8 @@
     "desc": "Area has an additional Expedition modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Expedition",
-        "desc": "Area has an additional Expedition modifier"
+        "name": "先行者之力碎片：死境探險",
+        "desc": "區域有一個額外的死境探險詞綴"
       }
     }
   },
@@ -1660,8 +1660,8 @@
     "desc": "Area has an additional Temple modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Temple",
-        "desc": "Area has an additional Temple modifier"
+        "name": "先行者之力碎片：神廟",
+        "desc": "區域有一個額外的神廟詞綴"
       }
     }
   },
@@ -1671,8 +1671,8 @@
     "desc": "Area has an additional Powerful Boss modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Powerful Map Boss",
-        "desc": "Area has an additional Powerful Boss modifier"
+        "name": "先行者之力碎片：強大地圖頭目",
+        "desc": "區域有一個額外的強大地圖頭目詞綴"
       }
     }
   },
@@ -1682,8 +1682,8 @@
     "desc": "Area has an additional Abyss modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Abyss",
-        "desc": "Area has an additional Abyss modifier"
+        "name": "先行者之力碎片：深淵",
+        "desc": "區域有一個額外的深淵詞綴"
       }
     }
   },
@@ -1693,8 +1693,8 @@
     "desc": "Area has an additional Generic Bonus modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Generic Bonus",
-        "desc": "Area has an additional Generic Bonus modifier"
+        "name": "先行者之力碎片：一般加成",
+        "desc": "區域有一個額外的一般加成詞綴"
       }
     }
   },
@@ -1704,8 +1704,8 @@
     "desc": "Area has an additional Strongbox modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Strongbox",
-        "desc": "Area has an additional Strongbox modifier"
+        "name": "先行者之力碎片：保險箱",
+        "desc": "區域有一個額外的保險箱詞綴"
       }
     }
   },
@@ -1715,8 +1715,8 @@
     "desc": "Area has an additional Azmeri Spirit modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Azmeri Spirit",
-        "desc": "Area has an additional Azmeri Spirit modifier"
+        "name": "先行者之力碎片：阿茲莫里魂靈",
+        "desc": "區域有一個額外的阿茲莫里魂靈詞綴"
       }
     }
   },
@@ -1726,8 +1726,8 @@
     "desc": "Area has an additional Essence modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Essence",
-        "desc": "Area has an additional Essence modifier"
+        "name": "先行者之力碎片：精髓",
+        "desc": "區域有一個額外的精髓詞綴"
       }
     }
   },
@@ -1737,8 +1737,8 @@
     "desc": "Area has an additional Shrines modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Shrines",
-        "desc": "Area has an additional Shrines modifier"
+        "name": "先行者之力碎片：神殿",
+        "desc": "區域有一個額外的神殿詞綴"
       }
     }
   },
@@ -1748,8 +1748,8 @@
     "desc": "Area has an additional Summoning Circles modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Summoning Circles",
-        "desc": "Area has an additional Summoning Circles modifier"
+        "name": "先行者之力碎片：召喚法陣",
+        "desc": "區域有一個額外的召喚法陣詞綴"
       }
     }
   },
@@ -1759,8 +1759,8 @@
     "desc": "Area has an additional Rogue Exiles modifier",
     "translates": {
       "traditional chinese": {
-        "name": "Precursor Fragment: Rogue Exiles",
-        "desc": "Area has an additional Rogue Exiles modifier"
+        "name": "先行者之力碎片：盜賊流亡者",
+        "desc": "區域有一個額外的盜賊流亡者詞綴"
       }
     }
   },
@@ -1770,8 +1770,8 @@
     "desc": "Citadel Boss has reached their Pinnacle of Power",
     "translates": {
       "traditional chinese": {
-        "name": "Citadel Improved",
-        "desc": "Citadel Boss has reached their Pinnacle of Power"
+        "name": "城塞已強化",
+        "desc": "城塞頭目已達到巔峰之力"
       }
     }
   },

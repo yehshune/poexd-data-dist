@@ -1,9 +1,9 @@
 {
   "poe1": {
-    "patchVersion": "3.30.0.9"
+    "patchVersion": "3.30.0.9.2"
   },
   "poe2": {
-    "patchVersion": "1.0.0.2.4"
+    "patchVersion": "1.0.0.3"
   },
-  "generatedAt": "2026-12-12T03:05:19.018Z"
+  "generatedAt": "2026-12-13T01:20:50.402Z"
 }
