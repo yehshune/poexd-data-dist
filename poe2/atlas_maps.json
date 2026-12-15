@@ -3237,7 +3237,7 @@
     "bosses": [
       {
         "id": "FrozenOneConquerorsBossEndGame",
-        "name": "邪惡典獄長．莫里卡",
+        "name": "恐懼典獄長．歐斯溫",
         "name_en": "Oswin, the Dread Warden"
       }
     ]
@@ -3288,7 +3288,7 @@
     "bosses": [
       {
         "id": "FaridunOlrothConquerorsBossEndGame",
-        "name": "法里登王子．亞茲馬迪",
+        "name": "時光之誓．梅斯拉",
         "name_en": "Meslar, the Time Sworn"
       }
     ]
@@ -3306,7 +3306,7 @@
     "bosses": [
       {
         "id": "CaptainSandstormConquerorsBossEndGame",
-        "name": "眼鏡蛇領主．艾爾札拉",
+        "name": "雜響之王．伊赫莫德",
         "name_en": "Ihemod, the Rattling King"
       }
     ]
@@ -3324,7 +3324,7 @@
     "bosses": [
       {
         "id": "FireBeastConquerorsBossEndGame",
-        "name": "墮炎．沃納斯",
+        "name": "烈焰暴君．萊爾頓",
         "name_en": "Ryaldon, the Flaming Tyrant"
       }
     ]
@@ -3342,12 +3342,12 @@
     "bosses": [
       {
         "id": "BloodPriestessConquerorsBossEndGame",
-        "name": "飲血者．伊希利茲",
+        "name": "沸血者．阿瑪提里",
         "name_en": "Amatili, the Blood Boiler"
       },
       {
         "id": "BloodPriestConquerorsBossEndGame",
-        "name": "撕肉者．吉克塔茲",
+        "name": "剝皮者．阿波奇托",
         "name_en": "Apokito, the Skin Flayer"
       }
     ]
@@ -3376,7 +3376,7 @@
     "bosses": [
       {
         "id": "IcyOwlConquerorsBossEndGame",
-        "name": "凍結之爪．拉卡爾",
+        "name": "冰川尖嘯．克里札爾",
         "name_en": "Crizar, the Glacial Screech"
       }
     ]
@@ -3394,7 +3394,7 @@
     "bosses": [
       {
         "id": "ViperNapuatziConquerorsBossEndGame",
-        "name": "迷失長矛．萊塔拉",
+        "name": "霧縛者．瓦夏",
         "name_en": "Vasya, the Mistbound"
       }
     ]
@@ -3430,7 +3430,7 @@
     "bosses": [
       {
         "id": "BoneCultist_NecromancerConquerorsBossEndGame",
-        "name": "骨術師．泰克．博．古格",
+        "name": "惡毒之舌．雷克．塔克．波爾",
         "name_en": "Rek Tak Por, the Vile Tongued"
       }
     ]
@@ -3481,7 +3481,7 @@
     "bosses": [
       {
         "id": "PrisonerConquerorsBossEndGame",
-        "name": "不屈者．普魯維斯",
+        "name": "無神者．阿瓦利烏斯",
         "name_en": "Avalius, the Faithless"
       }
     ]
@@ -3499,7 +3499,7 @@
     "bosses": [
       {
         "id": "GuillotineExecutionerConquerorsBoss_EndGame",
-        "name": "恐懼行刑官．瓦倫",
+        "name": "遭唾棄的戰斧．波頓",
         "name_en": "Bodom, the Scorned Axe"
       }
     ]
@@ -3517,7 +3517,7 @@
     "bosses": [
       {
         "id": "BitterGuyBossConquerorsBoss_EndGame",
-        "name": "破裂者．凱羅斯",
+        "name": "受難者．帕倫",
         "name_en": "Paron, the Suffering"
       }
     ]
@@ -3776,7 +3776,7 @@
     "bosses": [
       {
         "id": "FallenGodMinibossMAP_",
-        "name": "Remius, Auria's Chosen Son",
+        "name": "歐力亞的天選之子．雷米烏斯",
         "name_en": "Remius, Auria's Chosen Son"
       }
     ]
@@ -3805,7 +3805,7 @@
     "bosses": [
       {
         "id": "FountainStatueBossMAP_",
-        "name": "The Heinous Violation",
+        "name": "可憎褻瀆",
         "name_en": "The Heinous Violation"
       }
     ]
@@ -3823,7 +3823,7 @@
     "bosses": [
       {
         "id": "PrimordialBlightedCoreMAP_",
-        "name": "Core of the Blight",
+        "name": "凋落之核",
         "name_en": "Core of the Blight"
       }
     ]
@@ -3985,7 +3985,7 @@
     "bosses": [
       {
         "id": "TwilightOrderHighPriestBossMAP_",
-        "name": "Acheron, Priest of the Damned",
+        "name": "詛亡祭司．阿刻戎",
         "name_en": "Acheron, Priest of the Damned"
       }
     ]

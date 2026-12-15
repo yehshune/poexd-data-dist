@@ -1781,8 +1781,8 @@
     "desc": "Contains 3 additional Strongboxes",
     "translates": {
       "traditional chinese": {
-        "name": "Found Strongboxes",
-        "desc": "Contains 3 additional Strongboxes"
+        "name": "找到保險箱",
+        "desc": "含有額外 3 個保險箱"
       }
     }
   },
@@ -1792,8 +1792,8 @@
     "desc": "Contains 2 additional Azmeri Spirits",
     "translates": {
       "traditional chinese": {
-        "name": "Wild Azmeri Spirits",
-        "desc": "Contains 2 additional Azmeri Spirits"
+        "name": "狂野阿茲莫里魂靈",
+        "desc": "含有額外 2 個阿茲莫里魂靈"
       }
     }
   },
@@ -1803,8 +1803,8 @@
     "desc": "Contains 2 additional Essence Packs",
     "translates": {
       "traditional chinese": {
-        "name": "Scattered Essences",
-        "desc": "Contains 2 additional Essence Packs"
+        "name": "零散的精髓",
+        "desc": "含有額外 2 個精髓怪物群"
       }
     },
     "tokens": [
@@ -1817,8 +1817,8 @@
     "desc": "Contains 2 additional Shrines",
     "translates": {
       "traditional chinese": {
-        "name": "Nature's Shrines",
-        "desc": "Contains 2 additional Shrines"
+        "name": "自然之神殿",
+        "desc": "含有額外 2 個神殿"
       }
     }
   },
@@ -1828,8 +1828,8 @@
     "desc": "Contains 2 additional Summoning Circles",
     "translates": {
       "traditional chinese": {
-        "name": "Scattering Stones",
-        "desc": "Contains 2 additional Summoning Circles"
+        "name": "散布之石",
+        "desc": "含有額外 2 個召喚法陣"
       }
     }
   },
@@ -1839,8 +1839,8 @@
     "desc": "Contains 2 additional Rogue Exiles",
     "translates": {
       "traditional chinese": {
-        "name": "Poaching Rogues",
-        "desc": "Contains 2 additional Rogue Exiles"
+        "name": "偷獵盜賊",
+        "desc": "含有額外 2 名盜賊流亡者"
       }
     }
   },
