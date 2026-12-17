@@ -2301,20 +2301,20 @@
     ]
   },
   "MapPrecipice": {
-    "name": "Precipice",
+    "name": "Forge",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Precipice",
+      "english": "Forge",
       "traditional chinese": "陡斷峭壁"
     },
     "bosses": [
       {
-        "id": "FireBeastBossMAP__",
-        "name": "煉獄之怒．莫瓦克",
-        "name_en": "Morvak, the Infernal"
+        "id": "TitanBossMap",
+        "name": "巨型守衛者．瓦斯威德",
+        "name_en": "Vastweld, the Colossal Guardian"
       }
     ]
   },
@@ -3692,20 +3692,20 @@
     ]
   },
   "MapTrail": {
-    "name": "Trail",
+    "name": "Creek",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Trail",
+      "english": "Creek",
       "traditional chinese": "小徑"
     },
     "bosses": [
       {
-        "id": "YamaBossMAP_",
-        "name": "白之亞瑪",
-        "name_en": "Yama The White"
+        "id": "SwollenMillerBossMAP",
+        "name": "憎恨之靈．提爾尼",
+        "name_en": "Tierney, the Hateful"
       }
     ]
   },
@@ -3746,20 +3746,20 @@
     ]
   },
   "MapSeptic": {
-    "name": "Epitaph",
+    "name": "Septic",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Epitaph",
+      "english": "Septic",
       "traditional chinese": "腐敗之地"
     },
     "bosses": [
       {
-        "id": "WifeMonsterMap_",
-        "name": "恐懼之伴．賽菲菈",
-        "name_en": "Saphira, The Dread Consort"
+        "id": "RatKingMAP_",
+        "name": "狂暴之王",
+        "name_en": "The Rabid King"
       }
     ]
   },
@@ -3793,20 +3793,20 @@
     }
   },
   "MapUrbanPark": {
-    "name": "Urban Park",
+    "name": "Riverhold",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Urban Park",
+      "english": "Riverhold",
       "traditional chinese": "城市公園"
     },
     "bosses": [
       {
-        "id": "FountainStatueBossMAP_",
-        "name": "可憎褻瀆",
-        "name_en": "The Heinous Violation"
+        "id": "EzomyteReaperBossMAP",
+        "name": "幽暗凶靈．薩瑞爾",
+        "name_en": "Thariel, the Umbral Wraith"
       }
     ]
   },
@@ -3829,20 +3829,20 @@
     ]
   },
   "MapCloister": {
-    "name": "Hidden Grotto",
+    "name": "Cloister",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Hidden Grotto",
+      "english": "Cloister",
       "traditional chinese": "修道院"
     },
     "bosses": [
       {
-        "id": "GiantSkeletonSnakeBossMap",
-        "name": "骨之暴君．札瓦里",
-        "name_en": "Zar Wali, the Bone Tyrant"
+        "id": "FallenGodMinibossMAP_",
+        "name": "歐力亞的天選之子．雷米烏斯",
+        "name_en": "Remius, Auria's Chosen Son"
       }
     ]
   },
@@ -3865,74 +3865,74 @@
     ]
   },
   "MapCabaret": {
-    "name": "Seepage",
+    "name": "Cabaret",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Seepage",
+      "english": "Cabaret",
       "traditional chinese": "歌舞廳"
     },
     "bosses": [
       {
-        "id": "FungusBehemothMap",
-        "name": "真菌巨靈",
-        "name_en": "The Fungus Behemoth"
+        "id": "DwarvenPipeBossMAP_",
+        "name": "放浪者．瓦倫提諾",
+        "name_en": "Valentino, the Bohemian"
       }
     ]
   },
   "MapDivineHeights": {
-    "name": "Divine Heights",
+    "name": "Lofty Summit",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Divine Heights",
+      "english": "Lofty Summit",
       "traditional chinese": "神聖高地"
     },
     "bosses": [
       {
-        "id": "EssiePaulius_PauliusMAP_",
-        "name": "誓約守護者．莫廷",
-        "name_en": "Mortin, the Sworn Guardian"
+        "id": "BlackJawMap",
+        "name": "無情者．歐羅頓",
+        "name_en": "Oloton, the Remorseless"
       }
     ]
   },
   "MapMarooned": {
-    "name": "Marooned",
+    "name": "Sandspit",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Marooned",
+      "english": "Sandspit",
       "traditional chinese": "孤絕之地"
     },
     "bosses": [
       {
-        "id": "CaptainSandstormMAP_",
-        "name": "覆鱗者．澤拉斯",
-        "name_en": "Serath, the Scaled One"
+        "id": "GreatWhiteOneMAP_",
+        "name": "沙行者",
+        "name_en": "The Sandstrider"
       }
     ]
   },
   "MapKingdomsEdge": {
-    "name": "Kingdom's Edge",
+    "name": "Deserted",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Kingdom's Edge",
+      "english": "Deserted",
       "traditional chinese": "王國之緣"
     },
     "bosses": [
       {
-        "id": "HarbourGuardBossMAP_",
-        "name": "征服者．雷諾爾",
-        "name_en": "Raynor, the Subjugator"
+        "id": "BoneCultist_NecromancerBossMAPSOLO",
+        "name": "深坑之王",
+        "name_en": "Lord of the Pit"
       }
     ]
   },
@@ -4062,20 +4062,20 @@
     }
   },
   "MapSuburb": {
-    "name": "Suburb",
+    "name": "Necropolis",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Suburb",
+      "english": "Necropolis",
       "traditional chinese": "郊區"
     },
     "bosses": [
       {
-        "id": "GemlingBossMAP_",
-        "name": "寶石覆殼者．奈托爾",
-        "name_en": "Netor, the Gem-Crusted"
+        "id": "HusbandMonsterMAP",
+        "name": "暗黑執政官．泰科",
+        "name_en": "Tycho, the Black Praetor"
       }
     ]
   },
@@ -4098,146 +4098,146 @@
     ]
   },
   "MapGhetto": {
-    "name": "Blooming Field",
+    "name": "Ghetto",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Blooming Field",
+      "english": "Ghetto",
       "traditional chinese": "赤貧居所"
     },
     "bosses": [
       {
-        "id": "CrowBellBossMap_",
-        "name": "黑鴉",
-        "name_en": "The Black Crow"
+        "id": "MidwifeBossMAP_",
+        "name": "閹割者．瑪戈",
+        "name_en": "Margot, the Castrator"
       }
     ]
   },
   "MapPlaza": {
-    "name": "Decay",
+    "name": "Plaza",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Decay",
+      "english": "Plaza",
       "traditional chinese": "廣場"
     },
     "bosses": [
       {
-        "id": "FungusBehemothMap",
-        "name": "真菌巨靈",
-        "name_en": "The Fungus Behemoth"
+        "id": "FountainStatueBossMAP_",
+        "name": "可憎褻瀆",
+        "name_en": "The Heinous Violation"
       }
     ]
   },
   "MapMausoleum": {
-    "name": "Steaming Springs",
+    "name": "Mausoleum",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Steaming Springs",
+      "english": "Mausoleum",
       "traditional chinese": "地窖迴廊"
     },
     "bosses": [
       {
-        "id": "SerpentClanCasterBossMap",
-        "name": "巨蛇女王．瑪娜莎",
-        "name_en": "Manassa, the Serpent Queen"
+        "id": "PrimordialBlightedCoreMAP_",
+        "name": "凋落之核",
+        "name_en": "Core of the Blight"
       }
     ]
   },
   "MapDomicile": {
-    "name": "Bastille",
+    "name": "Domicile",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Bastille",
+      "english": "Domicile",
       "traditional chinese": "居所"
     },
     "bosses": [
       {
-        "id": "FrozenOneBossMAP_",
-        "name": "霜禍．維納",
-        "name_en": "Veynar, the Frostbane"
+        "id": "GemlingBossMAP_",
+        "name": "寶石覆殼者．奈托爾",
+        "name_en": "Netor, the Gem-Crusted"
       }
     ]
   },
   "MapWharf": {
-    "name": "Port",
+    "name": "Wharf",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Port",
+      "english": "Wharf",
       "traditional chinese": "碼頭"
     },
     "bosses": [
       {
-        "id": "CaptainRothBossMAP",
-        "name": "深海領主．瑪爾戈",
-        "name_en": "Malgor, the Nautilord"
+        "id": "HarbourGuardBossMAP_",
+        "name": "征服者．雷諾爾",
+        "name_en": "Raynor, the Subjugator"
       }
     ]
   },
   "MapMezzanine": {
-    "name": "Decay",
+    "name": "Mezzanine",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Decay",
+      "english": "Mezzanine",
       "traditional chinese": "樓中樓"
     },
     "bosses": [
       {
-        "id": "FungusBehemothMap",
-        "name": "真菌巨靈",
-        "name_en": "The Fungus Behemoth"
+        "id": "TwilightOrderHighPriestBossMAP_",
+        "name": "詛亡祭司．阿刻戎",
+        "name_en": "Acheron, Priest of the Damned"
       }
     ]
   },
   "MapAcademy": {
-    "name": "Academy",
+    "name": "Epitaph",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Academy",
+      "english": "Epitaph",
       "traditional chinese": "惡靈學院"
     },
     "bosses": [
       {
-        "id": "EssiePaulius_PauliusMAP_",
-        "name": "誓約守護者．莫廷",
-        "name_en": "Mortin, the Sworn Guardian"
+        "id": "WifeMonsterMap_",
+        "name": "恐懼之伴．賽菲菈",
+        "name_en": "Saphira, The Dread Consort"
       }
     ]
   },
   "MapOverlook": {
-    "name": "Overlook",
+    "name": "Vaal City",
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
     "tags": [],
     "translates": {
-      "english": "Overlook",
+      "english": "Vaal City",
       "traditional chinese": "眺望台"
     },
     "bosses": [
       {
-        "id": "TwilightOrderTenderizerMAP_",
-        "name": "清算之槌．烏爾托爾",
-        "name_en": "Ultor, Reckoning's Hammer"
+        "id": "ViperNapuatziMAP",
+        "name": "邪魔毒蛇．納普阿茲",
+        "name_en": "Viper Napuatzi"
       }
     ]
   }
