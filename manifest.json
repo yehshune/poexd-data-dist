@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-18T06:59:19.053Z",
-  "sourceCommit": "3b582523ba262a4bc0c25ab206f98c1cb4216345",
+  "generatedAt": "2026-12-19T07:15:30.619Z",
+  "sourceCommit": "420726eff0bb698ee10e3821daa28ebe1a32a118",
   "games": {
     "poe1": {
       "patchVersion": "3.30.0.9.2"
@@ -12,34 +12,34 @@
   },
   "batches": {
     "poe2/game": {
-      "builtAt": "2026-12-18T06:57:01.916Z",
+      "builtAt": "2026-12-19T07:13:22.791Z",
       "patch": "1.0.0.5.3",
       "schemaVersion": 1
     },
     "poe1/game": {
-      "builtAt": "2026-12-18T06:57:29.049Z",
+      "builtAt": "2026-12-19T07:13:46.959Z",
       "patch": "3.30.0.9.2",
       "schemaVersion": 1
     },
     "poe1/mercenary": {
-      "builtAt": "2026-12-18T06:57:29.917Z",
+      "builtAt": "2026-12-19T07:13:47.889Z",
       "patch": "3.30.0.9.2",
       "schemaVersion": 1
     },
     "poe1/trade-filters": {
-      "builtAt": "2026-12-18T06:58:48.201Z",
+      "builtAt": "2026-12-19T07:14:59.146Z",
       "schemaVersion": 1
     },
     "poe2/trade-filters": {
-      "builtAt": "2026-12-18T06:58:48.201Z",
+      "builtAt": "2026-12-19T07:14:59.146Z",
       "schemaVersion": 1
     },
     "market": {
-      "builtAt": "2026-12-18T06:59:16.626Z",
+      "builtAt": "2026-12-19T07:15:27.855Z",
       "schemaVersion": 1
     },
     "game-icons": {
-      "builtAt": "2026-12-18T06:57:39.306Z",
+      "builtAt": "2026-12-19T07:13:58.616Z",
       "patch": "3.30.0.9.2+1.0.0.5.3",
       "schemaVersion": 1
     }
@@ -1321,14 +1321,14 @@
     },
     "poe2/locales/en/mod-lines.json": {
       "batch": "poe2/game",
-      "sha256": "157251c0fbdc59b630069b1813f4cbf81c01c553fde0ef004777f5fe947ce081",
-      "bytes": 226441,
+      "sha256": "479c74494ce2606e684118eb8d6c06c659436b0f7657c87d31fdb796c0f66606",
+      "bytes": 226481,
       "schema": 2
     },
     "poe2/locales/en/stat-text-items.json": {
       "batch": "poe2/game",
-      "sha256": "c60b3dcf9ba40e23463edfeb45dc1339268bfda211a079aef9ba99a49c85f6f6",
-      "bytes": 900605,
+      "sha256": "d0fbdccfc8087d67c3458e6e6acb13e42558fe579f2c417a441144f6bbab22df",
+      "bytes": 900565,
       "schema": 2
     },
     "poe2/locales/en/stat-text-passives.json": {
@@ -1357,8 +1357,8 @@
     },
     "poe2/locales/en/trade-stats.json": {
       "batch": "market",
-      "sha256": "b4a562c05bec32e55181de7488b6afe5f00237950155446702c7d4c7c6ec2dc1",
-      "bytes": 673238,
+      "sha256": "72fb94ffb36d8355466833e456458f46548dba8be49d00c06b32bd6660bf2d35",
+      "bytes": 674525,
       "schema": 1
     },
     "poe2/locales/es/items.json": {
@@ -1482,31 +1482,31 @@
     },
     "poe2/locales/zh-CN/items.json": {
       "batch": "poe2/game",
-      "sha256": "e8a19b9f9ba6832fced0423cae1f20e6b9c4ca6dd430ca1e6c2c47e98694e973",
-      "bytes": 90744
+      "sha256": "eaa0444916bce4385aed3cb8b95cc3914ce01adaf2ad36a99bb54a295a466942",
+      "bytes": 90699
     },
     "poe2/locales/zh-CN/mod-lines.json": {
       "batch": "poe2/game",
-      "sha256": "52025dda97298795061e3ff3b6dea96842a81bbf61c9265a5778347d0c9af230",
-      "bytes": 205781,
+      "sha256": "de6d5482f8979360dd7014b78eb08019bac0ebe315a0e678b3690a8d25df1374",
+      "bytes": 205817,
       "schema": 2
     },
     "poe2/locales/zh-CN/passive-names.json": {
       "batch": "poe2/game",
-      "sha256": "3c601c5382674f0022c3884432da26054364894a8f2851dcb56fdeea3c570ae5",
-      "bytes": 107197,
+      "sha256": "b8f54aa41f3ad8bc8807276770817c10b81aa9b72ccd4c9e2f664468ba6d3f51",
+      "bytes": 108872,
       "schema": 1
     },
     "poe2/locales/zh-CN/result-labels.json": {
       "batch": "poe2/game",
-      "sha256": "99032be6c0bc9cfca7087e016af588f1076e3a76ef3413d7072298359eb4f9e0",
-      "bytes": 1235008,
+      "sha256": "66cdb88728b0ba0889cdcb8d2f70fa0dc31210a8372ff70487e016db09c76e3f",
+      "bytes": 1253197,
       "schema": 1
     },
     "poe2/locales/zh-CN/stat-text-items.json": {
       "batch": "poe2/game",
-      "sha256": "9fea39629297df6fdae05cbad625594e2d519f79912e725cded7c5cd19e1feaa",
-      "bytes": 828298,
+      "sha256": "411e53338b12ab6dea72a4095e239d5ef51faa966aca1fc6de20a650792f6ebf",
+      "bytes": 828262,
       "schema": 2
     },
     "poe2/locales/zh-CN/stat-text-passives.json": {
@@ -1547,8 +1547,8 @@
     },
     "poe2/locales/zh-CN/trade-stats.json": {
       "batch": "market",
-      "sha256": "1e7f3cc2f7711efce25fce24b9dc099c1c795c4a0a573cada2bb7b20ce690562",
-      "bytes": 612435,
+      "sha256": "96978bc93a5fbe451fad07a4023c313554c6b206a69b374f9b3286700d973b78",
+      "bytes": 613596,
       "schema": 1
     },
     "poe2/locales/zh-TW/items.json": {
@@ -1558,8 +1558,8 @@
     },
     "poe2/locales/zh-TW/mod-lines.json": {
       "batch": "poe2/game",
-      "sha256": "67a3828630cd3ae6782cbbc6f4c05450295ea0b1b5c1d627cb320c98aa31e6d5",
-      "bytes": 204668,
+      "sha256": "a7a3f85798c22a6e432429b747e6d4f0778f0b26f18583f36ac32be1c1a4349c",
+      "bytes": 204704,
       "schema": 2
     },
     "poe2/locales/zh-TW/passive-names.json": {
@@ -1576,8 +1576,8 @@
     },
     "poe2/locales/zh-TW/stat-text-items.json": {
       "batch": "poe2/game",
-      "sha256": "24afc05a84a25a623817478a1c6e1db389eb7e24ba26d6670806b20ec075861e",
-      "bytes": 789944,
+      "sha256": "45a441516a1621452966dd987414cd63602d31e3bb70d9d245b0f066380094b0",
+      "bytes": 789908,
       "schema": 2
     },
     "poe2/locales/zh-TW/stat-text-passives.json": {
@@ -1618,14 +1618,14 @@
     },
     "poe2/locales/zh-TW/trade-stats.json": {
       "batch": "market",
-      "sha256": "3e002f3feb216beb2baef3f304ec19fa67c37da2934f6894e3785cb5dffa3474",
-      "bytes": 599509,
+      "sha256": "0c5c20568b68ff025caa8856d6b2bdc05896fca950f0066e92b576204f85bcc7",
+      "bytes": 601726,
       "schema": 1
     },
     "poe2/mods-tiers.json": {
       "batch": "poe2/game",
-      "sha256": "8d0ae2bdd60ae1114c3cd20a52c005e167ef440000eb3960f084d830a4a4d95f",
-      "bytes": 1279809,
+      "sha256": "e97e5e5b9714c69f5137b678d148fb17ed98d02ff483f4e422c7951a09c901fa",
+      "bytes": 1279920,
       "schema": 2
     },
     "poe2/socketables.json": {
