@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
-  "generatedAt": "2026-12-24T08:26:28.386Z",
-  "sourceCommit": "3f279b41712627ef5fd2e92b6fa7e738e032b967",
+  "generatedAt": "2026-12-24T08:45:25.112Z",
+  "sourceCommit": "7d853e4a1eb8b00d17fa60c06d31a235f3fc705b",
   "games": {
     "poe1": {
       "patchVersion": "3.30.0.9.2"
@@ -12,34 +12,34 @@
   },
   "batches": {
     "poe2/game": {
-      "builtAt": "2026-12-24T08:24:10.085Z",
+      "builtAt": "2026-12-24T08:41:48.880Z",
       "patch": "1.0.1.2.2",
       "schemaVersion": 1
     },
     "poe1/game": {
-      "builtAt": "2026-12-24T08:24:33.115Z",
+      "builtAt": "2026-12-24T08:42:14.237Z",
       "patch": "3.30.0.9.2",
       "schemaVersion": 1
     },
     "poe1/mercenary": {
-      "builtAt": "2026-12-24T08:24:34.270Z",
+      "builtAt": "2026-12-24T08:42:15.089Z",
       "patch": "3.30.0.9.2",
       "schemaVersion": 1
     },
     "poe1/trade-filters": {
-      "builtAt": "2026-12-24T08:25:51.563Z",
+      "builtAt": "2026-12-24T08:44:50.597Z",
       "schemaVersion": 1
     },
     "poe2/trade-filters": {
-      "builtAt": "2026-12-24T08:25:51.563Z",
+      "builtAt": "2026-12-24T08:44:50.598Z",
       "schemaVersion": 1
     },
     "market": {
-      "builtAt": "2026-12-24T08:26:24.257Z",
+      "builtAt": "2026-12-24T08:45:21.446Z",
       "schemaVersion": 1
     },
     "game-icons": {
-      "builtAt": "2026-12-24T08:24:48.225Z",
+      "builtAt": "2026-12-24T08:42:25.141Z",
       "patch": "3.30.0.9.2+1.0.1.2.2",
       "schemaVersion": 1
     }
@@ -1618,8 +1618,8 @@
     },
     "poe2/locales/zh-TW/trade-stats.json": {
       "batch": "market",
-      "sha256": "6a80893fad2e46764da13b4a0166060cc31b8611f9afd43816c0eaa10c4fea05",
-      "bytes": 608426,
+      "sha256": "cf2bd989f0c5481e5def89f80d4a637d37163d2d345677e71f8df05079d35a2e",
+      "bytes": 608479,
       "schema": 1
     },
     "poe2/mods-tiers.json": {
@@ -1642,8 +1642,8 @@
     },
     "poe2/uniques.json": {
       "batch": "poe2/game",
-      "sha256": "a31e1e9fc6c6ae2cb9738f08d3af646c64705eeb0949cb9dd623835f352b0129",
-      "bytes": 508924
+      "sha256": "48982aa193501207874585fe8a48f7a008d7a0aca2b69d95e0cb7ff60be2526e",
+      "bytes": 508508
     }
   }
 }
