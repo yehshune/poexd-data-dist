@@ -341,7 +341,7 @@
     "bosses": [
       {
         "id": "FungusBehemothMap",
-        "name": "真菌巨靈",
+        "name": "真菌巨獸",
         "name_en": "The Fungus Behemoth"
       }
     ]
@@ -636,7 +636,7 @@
     "bosses": [
       {
         "id": "FungusBehemothMap",
-        "name": "真菌巨靈",
+        "name": "真菌巨獸",
         "name_en": "The Fungus Behemoth"
       }
     ]
@@ -690,7 +690,7 @@
     "bosses": [
       {
         "id": "FungusBehemothMap",
-        "name": "真菌巨靈",
+        "name": "真菌巨獸",
         "name_en": "The Fungus Behemoth"
       }
     ]
@@ -2308,7 +2308,7 @@
     "tags": [],
     "translates": {
       "english": "Forge",
-      "traditional chinese": "陡斷峭壁"
+      "traditional chinese": "鍛造廠"
     },
     "bosses": [
       {
@@ -3630,7 +3630,11 @@
     "group": "map",
     "IsUniqueMapArea": false,
     "IsHideout": false,
-    "tags": [],
+    "tags": [
+      "deadly_map_boss",
+      "pinnacle_boss",
+      "quest"
+    ],
     "translates": {
       "english": "The Sanguar Sanctuary",
       "traditional chinese": "鮮血聖所"
@@ -3699,7 +3703,7 @@
     "tags": [],
     "translates": {
       "english": "Creek",
-      "traditional chinese": "小徑"
+      "traditional chinese": "溪谷"
     },
     "bosses": [
       {
@@ -3800,7 +3804,7 @@
     "tags": [],
     "translates": {
       "english": "Riverhold",
-      "traditional chinese": "城市公園"
+      "traditional chinese": "河堡"
     },
     "bosses": [
       {
@@ -3890,7 +3894,7 @@
     "tags": [],
     "translates": {
       "english": "Lofty Summit",
-      "traditional chinese": "神聖高地"
+      "traditional chinese": "巍峨峰頂"
     },
     "bosses": [
       {
@@ -3908,7 +3912,7 @@
     "tags": [],
     "translates": {
       "english": "Sandspit",
-      "traditional chinese": "孤絕之地"
+      "traditional chinese": "沙吐"
     },
     "bosses": [
       {
@@ -3926,7 +3930,7 @@
     "tags": [],
     "translates": {
       "english": "Deserted",
-      "traditional chinese": "王國之緣"
+      "traditional chinese": "荒漠"
     },
     "bosses": [
       {
@@ -4069,7 +4073,7 @@
     "tags": [],
     "translates": {
       "english": "Necropolis",
-      "traditional chinese": "郊區"
+      "traditional chinese": "墓地"
     },
     "bosses": [
       {
@@ -4141,13 +4145,13 @@
     "tags": [],
     "translates": {
       "english": "Mausoleum",
-      "traditional chinese": "地窖迴廊"
+      "traditional chinese": "靜縊陵墓"
     },
     "bosses": [
       {
-        "id": "PrimordialBlightedCoreMAP_",
-        "name": "凋落之核",
-        "name_en": "Core of the Blight"
+        "id": "PrimordialBlightBossMAP_",
+        "name": "蹂躪凋落魔",
+        "name_en": "Ravaging Blightfiend"
       }
     ]
   },
@@ -4213,7 +4217,7 @@
     "tags": [],
     "translates": {
       "english": "Epitaph",
-      "traditional chinese": "惡靈學院"
+      "traditional chinese": "墓誌銘"
     },
     "bosses": [
       {
@@ -4231,7 +4235,7 @@
     "tags": [],
     "translates": {
       "english": "Vaal City",
-      "traditional chinese": "眺望台"
+      "traditional chinese": "瓦爾古城"
     },
     "bosses": [
       {
