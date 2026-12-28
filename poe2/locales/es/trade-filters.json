@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "gameVersion": "poe2",
   "locale": "es",
-  "source": "es.pathofexile.com",
+  "source": "pathofexile2.com",
   "groups": {
     "equipment_filters": "Filtros de equipamiento",
     "map_filters": "Filtros del final del juego",

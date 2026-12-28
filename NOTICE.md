@@ -26,12 +26,27 @@ credit this project and the original source, and follow that source's terms.
 
 Mod tiers, stat translations, item names, atlas data, icons, and other game content are extracted
 from the official Path of Exile client files and the official trade APIs (`/api/trade/data/*` and
-`/api/trade2/data/*`, on pathofexile.com and on Tencent's trade site). Simplified Chinese seeds in
+`/api/trade2/data/*`, on pathofexile.com, pathofexile2.com, their regional sites, and Tencent's trade site). Simplified Chinese seeds in
 `data/zh-cn/` come from the Tencent client.
 
 All rights to this content remain with Grinding Gear Games (and Tencent for the Chinese edition).
 This project does not license it to you. It is published for reference and for use by fan tools,
 and your use of it is subject to Grinding Gear Games' own terms and policies.
+
+### Exiled Exchange 2 / Awakened PoE Trade (MIT)
+
+The matcher rules in `src/price-check/` are ported from the `dataParser` of Exiled Exchange 2, and
+`data/price-check/poe2/` (stat grouping, comparison direction, icon URLs) was seeded from its
+published data. Exiled Exchange 2 is itself a fork of Awakened PoE Trade. Source repositories:
+
+- https://github.com/Kvan7/Exiled-Exchange-2
+- https://github.com/SnosMe/awakened-poe-trade
+
+These parts are used under the MIT License, with the same terms as printed below:
+
+```text
+Copyright (c) 2020 Alexander Drozdov
+```
 
 ### Path of Building Community (MIT)
 

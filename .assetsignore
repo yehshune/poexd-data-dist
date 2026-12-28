@@ -1,3 +1,5 @@
+# 桌面版 PoeXD 的查價資料不發布；CI 不產生，這裡防止本機部署誤傳
+price-check/
 # 圖示隨擴充打包，不走 Cloudflare 的 Data Update
 game-icons/
 folder-icons/

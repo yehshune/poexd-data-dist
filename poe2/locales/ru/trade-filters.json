@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "gameVersion": "poe2",
   "locale": "ru",
-  "source": "ru.pathofexile.com",
+  "source": "pathofexile2.com",
   "groups": {
     "equipment_filters": "Фильтры снаряжения",
     "map_filters": "Высокоуровневые фильтры",

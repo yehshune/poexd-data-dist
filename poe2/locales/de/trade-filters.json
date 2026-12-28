@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "gameVersion": "poe2",
   "locale": "de",
-  "source": "de.pathofexile.com",
+  "source": "pathofexile2.com",
   "groups": {
     "equipment_filters": "Filter: Ausrüstung",
     "map_filters": "Filter: Endgame",
