@@ -37,7 +37,8 @@ and your use of it is subject to Grinding Gear Games' own terms and policies.
 
 The matcher rules in `src/price-check/` are ported from the `dataParser` of Exiled Exchange 2, and
 `data/price-check/poe2/` (stat grouping, comparison direction, icon URLs) was seeded from its
-published data. Exiled Exchange 2 is itself a fork of Awakened PoE Trade. Source repositories:
+published data. `data/price-check/poe1/` was seeded the same way from the published data of Awakened
+PoE Trade, as adapted by PoeXD. Exiled Exchange 2 is itself a fork of Awakened PoE Trade. Source repositories:
 
 - https://github.com/Kvan7/Exiled-Exchange-2
 - https://github.com/SnosMe/awakened-poe-trade
